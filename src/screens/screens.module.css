@@ -1,0 +1,70 @@
+.screen {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 430px;
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: max(24px, env(safe-area-inset-top)) 20px max(34px, env(safe-area-inset-bottom));
+}
+
+.title { font-size: 30px; line-height: 36px; font-weight: 700; }
+.heading { font-size: 21px; line-height: 28px; font-weight: 500; }
+.muted { color: var(--text-muted); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.chip,
+.answer,
+.primary {
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  font-weight: 500;
+}
+
+.chip { padding: 10px 16px; }
+.chip[aria-pressed='true'] { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
+
+.primary {
+  margin-top: auto; /* sits at the bottom of the screen */
+  padding: 16px;
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--on-primary);
+}
+.primary:disabled { opacity: 0.4; }
+
+.answer { padding: 16px; text-align: left; }
+.correct { background: var(--correct-soft); border-color: var(--correct); color: var(--correct); }
+.wrong { background: var(--wrong-soft); border-color: var(--wrong); color: var(--wrong); }
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+.good { color: var(--correct); font-weight: 500; }
+.bad { color: var(--wrong); font-weight: 500; }
+
+.quizHeader {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+/* 44px is Apple's minimum comfortable tap size. */
+.close { width: 44px; height: 44px; margin-left: -14px; border: 0; background: none; color: inherit; }
+
+.image {
+  width: 100%;
+  height: min(210px, 22dvh); /* leaves room for Next on one screen */
+  object-fit: contain;
+  border-radius: var(--radius);
+  background: var(--border);
+}

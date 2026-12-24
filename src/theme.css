@@ -1,0 +1,28 @@
+/* "Midnight" colours and fonts, copied from the Figma variables. */
+:root {
+  --bg: #0b1020;
+  --surface: #171e33;
+  --text: #f3f4f6;
+  --text-muted: #a3adc2;
+  --primary: #22d3ee;
+  --on-primary: #07111f;
+  --correct: #4ade80;
+  --correct-soft: #0f3322;
+  --wrong: #f87171;
+  --wrong-soft: #3b1418;
+  --border: #2a3350;
+  --radius: 8px;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; margin: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/24px 'Space Grotesk', system-ui, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button { font: inherit; color: inherit; cursor: pointer; touch-action: manipulation; }
+button:disabled { cursor: default; }

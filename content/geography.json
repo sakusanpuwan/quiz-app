@@ -120,6 +120,19 @@
       ],
       "answer": 1,
       "explanation": "Kyoto was the earlier imperial capital."
+    },
+    {
+      "id": "geo-011",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Bangladesh",
+        "Japan",
+        "South Korea",
+        "Palau"
+      ],
+      "answer": 1,
+      "explanation": "A red disc on white represents the sun.",
+      "image": "flag-japan.svg"
     }
   ]
 }
