@@ -12,7 +12,9 @@ Questions live in `content/`. After editing them while the dev server is running
 
 ## Publish it (once)
 1. Create an empty repository on GitHub and push the `main` branch to it.
-2. In Cloudflare, create a Pages project from that repository. Build command `npm run build`, output directory `dist`.
+2. In Cloudflare, create a project from that repository. Build command `npm run build`. `wrangler.jsonc` tells Cloudflare to publish `dist/`.
+
+If a build fails, check `.node-version`: Cloudflare builds with that version of Node.
 
 Every later push to `main` publishes automatically.
 

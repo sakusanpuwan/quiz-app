@@ -1,0 +1,7 @@
+// Tells Cloudflare to publish the built files as they are.
+// Without this file it guesses a setup and changes the project during the build.
+{
+  "name": "quiz-app",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist" }
+}
