@@ -3,6 +3,8 @@ import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig({
+  // Leave the WebAssembly encoder as it is, so its .wasm file can be found.
+  optimizeDeps: { exclude: ['@jsquash/webp'] },
   plugins: [
     react(),
     // Creates the web manifest (name and icons) and the service worker (offline copy of the app).
@@ -21,7 +23,7 @@ export default defineConfig({
       },
       workbox: {
         // Only the app itself. Questions live in the database, so they are not stored twice.
-        globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,woff2,wasm}'],
         globIgnores: ['bank/**'],
       },
     }),

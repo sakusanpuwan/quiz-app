@@ -21,7 +21,7 @@ describe('Root', () => {
   test('downloads the bank, then shows its genres', async () => {
     const files: Record<string, BodyInit> = {
       'index.json': JSON.stringify({ version: 'v1', packs: [{ genre: 'History', file: 'h.pack' }], images: [] }),
-      'h.pack': new Uint8Array(gzipSync(JSON.stringify({ genre: 'History', questions: [] }))),
+      'h.pack': new Uint8Array(gzipSync(JSON.stringify({ genre: 'History', questions: [{ id: '1', prompt: 'p', options: ['a', 'b'], answer: 0 }] }))),
     }
     render(<Root db={new QuizDb('root-online')} get={async (path) => new Response(files[path])} />)
     expect(await screen.findByRole('button', { name: 'History' })).toBeTruthy()

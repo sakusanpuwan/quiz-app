@@ -59,3 +59,12 @@ Read `src/lib/progress.ts` and `picker.ts` with their tests.
 - State is replaced, not edited: `new Map(progress).set(...)`. React notices a new object, not a changed one.
 - **Database migration:** `version(2)` adds the `progress` table and leaves existing data alone.
 - To change the rules, edit `GAP` and `WRONG_SHARE` in `picker.ts`, or `RIGHT_TO_CLEAR` in `progress.ts`.
+
+## Stage 6: adding and editing in the app
+Read `src/lib/library.ts`, then `src/screens/QuestionForm.tsx` and `photo.ts`.
+
+- **Controlled inputs:** React state holds what each box shows, and `onChange` updates it.
+- `event.preventDefault()` stops the browser's own form submission, which would reload the page.
+- The `edits` table lists questions you changed or deleted, so bank updates skip them.
+- **Race condition:** an update and a save could both rewrite a pack. `lock.ts` makes them take turns.
+- **WebAssembly** runs compiled code in the browser. The WebP encoder is loaded only when you save a photo.

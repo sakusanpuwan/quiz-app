@@ -2,6 +2,8 @@ import { useState } from 'react'
 import { currentStreak, nextStreak, record, type Progress, type Streak } from './lib/progress'
 import type { QuestionFile } from './lib/schema'
 import Home from './screens/Home'
+import Manage from './screens/Manage'
+import type { Library } from './screens/QuestionForm'
 import type { GetImage } from './screens/QuestionImage'
 import Quiz from './screens/Quiz'
 
@@ -13,12 +15,13 @@ type Props = {
   savedProgress?: Progress[]
   savedStreak?: Streak
   onAnswer?: (row: Progress, streak: Streak) => void
+  library?: Library
 }
 
-export default function App({ genres, getImage = noImages, savedProgress = [], savedStreak, onAnswer }: Props) {
+export default function App({ genres, getImage = noImages, savedProgress = [], savedStreak, onAnswer, library }: Props) {
   // Remember what is switched off, so a newly downloaded genre starts switched on.
   const [off, setOff] = useState<string[]>([])
-  const [playing, setPlaying] = useState(false)
+  const [screen, setScreen] = useState<'home' | 'quiz' | 'manage'>('home')
   const [progress, setProgress] = useState(() => new Map(savedProgress.map((p) => [p.id, p])))
   const [streak, setStreak] = useState(savedStreak)
   const selected = genres.map((g) => g.genre).filter((g) => !off.includes(g))
@@ -31,10 +34,14 @@ export default function App({ genres, getImage = noImages, savedProgress = [], s
     onAnswer?.(row, days)
   }
 
-  if (playing) {
+  if (screen === 'manage' && library) {
+    return <Manage genres={genres} library={library} getImage={getImage} onClose={() => setScreen('home')} />
+  }
+
+  if (screen === 'quiz') {
     const pool = genres.filter((g) => selected.includes(g.genre))
     return (
-      <Quiz genres={pool} progress={progress} getImage={getImage} onAnswer={answer} onClose={() => setPlaying(false)} />
+      <Quiz genres={pool} progress={progress} getImage={getImage} onAnswer={answer} onClose={() => setScreen('home')} />
     )
   }
 
@@ -48,7 +55,8 @@ export default function App({ genres, getImage = noImages, savedProgress = [], s
       streak={currentStreak(streak)}
       wrongCount={genres.flatMap((g) => g.questions).filter((q) => progress.get(q.id)?.wrong).length}
       onToggle={toggle}
-      onStart={() => setPlaying(true)}
+      onStart={() => setScreen('quiz')}
+      onManage={library && (() => setScreen('manage'))}
     />
   )
 }

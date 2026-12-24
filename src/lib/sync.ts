@@ -1,5 +1,6 @@
 // Copies the published question bank into the database, and reads it back.
 import type { Pack, QuizDb, StoredImage } from './db'
+import { exclusive } from './lock'
 import { gunzipJson, gzipJson, mergeQuestions } from './packs'
 import { parseQuestionFile, type BankIndex, type QuestionFile } from './schema'
 
@@ -31,20 +32,27 @@ export async function syncBank(db: QuizDb, get: Get = fetchBank): Promise<boolea
     images.push({ name, hash, bytes: await (await download(get, `images/${name}`)).arrayBuffer() })
   }
 
-  const packs: Pack[] = []
-  for (const { genre, file } of index.packs) {
-    const incoming = await readPack(new Uint8Array(await (await download(get, file)).arrayBuffer()))
-    const stored = await db.packs.get(genre)
-    const existing = stored ? (await readPack(stored.bytes)).questions : []
-    const questions = mergeQuestions(existing, incoming.questions)
-    packs.push({ genre, bytes: await gzipJson({ genre, questions }) })
+  const bank: QuestionFile[] = []
+  for (const { file } of index.packs) {
+    bank.push(await readPack(new Uint8Array(await (await download(get, file)).arrayBuffer())))
   }
 
-  // All or nothing.
-  await db.transaction('rw', db.packs, db.images, db.meta, async () => {
-    await db.images.bulkPut(images)
-    await db.packs.bulkPut(packs)
-    await db.meta.put({ key: 'bankVersion', value: index.version })
+  await exclusive(async () => {
+    const edited = new Set((await db.edits.toArray()).map((e) => e.id))
+    const packs: Pack[] = []
+    for (const { genre, questions: incoming } of bank) {
+      const stored = await db.packs.get(genre)
+      const existing = stored ? (await readPack(stored.bytes)).questions : []
+      const questions = mergeQuestions(existing, incoming.filter((q) => !edited.has(q.id)))
+      if (questions.length > 0) packs.push({ genre, bytes: await gzipJson({ genre, questions }) })
+    }
+
+    // All or nothing.
+    await db.transaction('rw', db.packs, db.images, db.meta, async () => {
+      await db.images.bulkPut(images)
+      await db.packs.bulkPut(packs)
+      await db.meta.put({ key: 'bankVersion', value: index.version })
+    })
   })
   return true
 }

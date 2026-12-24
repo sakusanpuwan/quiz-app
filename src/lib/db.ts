@@ -6,17 +6,21 @@ export type Pack = { genre: string; bytes: Uint8Array<ArrayBuffer> } // gzipped 
 export type StoredImage = { name: string; hash: string; bytes: ArrayBuffer }
 export type Meta = { key: 'bankVersion' | 'streak'; value: string | Streak }
 
+export type Edit = { id: string } // a question you added, changed or deleted
+
 export class QuizDb extends Dexie {
   packs!: EntityTable<Pack, 'genre'>
   images!: EntityTable<StoredImage, 'name'>
   meta!: EntityTable<Meta, 'key'>
   progress!: EntityTable<Progress, 'id'>
+  edits!: EntityTable<Edit, 'id'>
 
   constructor(name = 'quiz') {
     super(name)
     // Only the keys are listed. Old versions stay, so phones can upgrade without losing data.
     this.version(1).stores({ packs: 'genre', images: 'name', meta: 'key' })
     this.version(2).stores({ progress: 'id' })
+    this.version(3).stores({ edits: 'id' })
   }
 }
 

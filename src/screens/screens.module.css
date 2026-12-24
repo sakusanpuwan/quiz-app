@@ -85,3 +85,26 @@
   font-weight: 500;
 }
 .small { color: var(--text-muted); font-size: 13px; line-height: 18px; }
+
+/* Forms. 16px text stops iPhone Safari zooming in when you tap a box. */
+.field {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+.row { display: flex; align-items: center; gap: 12px; min-height: 44px; }
+.back { align-self: flex-start; min-height: 44px; border: 0; background: none; color: var(--text-muted); }
+.secondary,
+.chosen {
+  padding: 16px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  font-weight: 500;
+}
+.chosen { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
+.screen > * { flex-shrink: 0; }

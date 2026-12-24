@@ -7,9 +7,10 @@ type Props = {
   wrongCount: number
   onToggle: (genre: string) => void
   onStart: () => void
+  onManage?: () => void
 }
 
-export default function Home({ genres, selected, streak, wrongCount, onToggle, onStart }: Props) {
+export default function Home({ genres, selected, streak, wrongCount, onToggle, onStart, onManage }: Props) {
   return (
     <main className={styles.screen}>
       <h1 className={styles.title}>Quiz</h1>
@@ -36,6 +37,11 @@ export default function Home({ genres, selected, streak, wrongCount, onToggle, o
       <button className={styles.primary} disabled={selected.length === 0} onClick={onStart}>
         Start
       </button>
+      {onManage && (
+        <button className={styles.secondary} onClick={onManage}>
+          Add or manage questions
+        </button>
+      )}
     </main>
   )
 }
