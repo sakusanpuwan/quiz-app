@@ -1,0 +1,125 @@
+{
+  "genre": "Science",
+  "questions": [
+    {
+      "id": "sci-001",
+      "prompt": "What is the chemical symbol for gold?",
+      "options": [
+        "Au",
+        "Ag",
+        "Gd",
+        "Go"
+      ],
+      "answer": 0,
+      "explanation": "Au comes from the Latin word aurum."
+    },
+    {
+      "id": "sci-002",
+      "prompt": "Which planet is closest to the Sun?",
+      "options": [
+        "Venus",
+        "Mercury",
+        "Mars",
+        "Earth"
+      ],
+      "answer": 1,
+      "explanation": "Venus is hotter, but Mercury is closer."
+    },
+    {
+      "id": "sci-003",
+      "prompt": "What gas do plants absorb during photosynthesis?",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Hydrogen"
+      ],
+      "answer": 2,
+      "explanation": "They use it with water and light to make glucose."
+    },
+    {
+      "id": "sci-004",
+      "prompt": "Which part of the cell contains most of its DNA?",
+      "options": [
+        "Ribosome",
+        "Mitochondrion",
+        "Cell membrane",
+        "Nucleus"
+      ],
+      "answer": 3,
+      "explanation": "Mitochondria hold a small amount of their own DNA."
+    },
+    {
+      "id": "sci-005",
+      "prompt": "What is the SI unit of force?",
+      "options": [
+        "Newton",
+        "Joule",
+        "Watt",
+        "Pascal"
+      ],
+      "answer": 0,
+      "explanation": "One newton accelerates 1 kg by 1 m/s²."
+    },
+    {
+      "id": "sci-006",
+      "prompt": "What is the most abundant gas in Earth's atmosphere?",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Argon",
+        "Carbon dioxide"
+      ],
+      "answer": 1,
+      "explanation": "Nitrogen is about 78% of dry air."
+    },
+    {
+      "id": "sci-007",
+      "prompt": "How many chromosomes are in a typical human body cell?",
+      "options": [
+        "23",
+        "44",
+        "46",
+        "48"
+      ],
+      "answer": 2,
+      "explanation": "They form 23 pairs."
+    },
+    {
+      "id": "sci-008",
+      "prompt": "What is the pH of pure water at 25 °C?",
+      "options": [
+        "0",
+        "5",
+        "14",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "That is neutral."
+    },
+    {
+      "id": "sci-009",
+      "prompt": "Which particle carries a negative charge?",
+      "options": [
+        "Electron",
+        "Proton",
+        "Neutron",
+        "Photon"
+      ],
+      "answer": 0,
+      "explanation": "Protons are positive and neutrons are neutral."
+    },
+    {
+      "id": "sci-010",
+      "prompt": "Which organ produces insulin?",
+      "options": [
+        "Liver",
+        "Pancreas",
+        "Kidney",
+        "Spleen"
+      ],
+      "answer": 1,
+      "explanation": "Beta cells in the pancreas release it."
+    }
+  ]
+}

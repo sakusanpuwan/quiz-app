@@ -1,0 +1,125 @@
+{
+  "genre": "History",
+  "questions": [
+    {
+      "id": "hist-001",
+      "prompt": "In which year did the Berlin Wall fall?",
+      "options": [
+        "1989",
+        "1987",
+        "1991",
+        "1993"
+      ],
+      "answer": 0,
+      "explanation": "It was opened on 9 November 1989."
+    },
+    {
+      "id": "hist-002",
+      "prompt": "In which year did the Second World War end?",
+      "options": [
+        "1943",
+        "1945",
+        "1944",
+        "1947"
+      ],
+      "answer": 1,
+      "explanation": "Japan formally surrendered on 2 September 1945."
+    },
+    {
+      "id": "hist-003",
+      "prompt": "Who was the first President of the United States?",
+      "options": [
+        "Thomas Jefferson",
+        "John Adams",
+        "George Washington",
+        "Abraham Lincoln"
+      ],
+      "answer": 2,
+      "explanation": "He took office in 1789."
+    },
+    {
+      "id": "hist-004",
+      "prompt": "Which ancient civilisation built Machu Picchu?",
+      "options": [
+        "Maya",
+        "Aztec",
+        "Olmec",
+        "Inca"
+      ],
+      "answer": 3,
+      "explanation": "It was built in the 15th century in what is now Peru."
+    },
+    {
+      "id": "hist-005",
+      "prompt": "In which year was Magna Carta sealed?",
+      "options": [
+        "1215",
+        "1066",
+        "1415",
+        "1649"
+      ],
+      "answer": 0,
+      "explanation": "King John agreed to it at Runnymede."
+    },
+    {
+      "id": "hist-006",
+      "prompt": "Who was the first person to walk on the Moon?",
+      "options": [
+        "Buzz Aldrin",
+        "Neil Armstrong",
+        "Yuri Gagarin",
+        "Michael Collins"
+      ],
+      "answer": 1,
+      "explanation": "Apollo 11 landed in July 1969."
+    },
+    {
+      "id": "hist-007",
+      "prompt": "The French Revolution began in which year?",
+      "options": [
+        "1776",
+        "1804",
+        "1789",
+        "1815"
+      ],
+      "answer": 2,
+      "explanation": "The Bastille was stormed on 14 July 1789."
+    },
+    {
+      "id": "hist-008",
+      "prompt": "Which ship sank after hitting an iceberg in April 1912?",
+      "options": [
+        "Lusitania",
+        "Britannic",
+        "Olympic",
+        "Titanic"
+      ],
+      "answer": 3,
+      "explanation": "It was on its first voyage, from Southampton to New York."
+    },
+    {
+      "id": "hist-009",
+      "prompt": "Who was the first woman to be Prime Minister of the United Kingdom?",
+      "options": [
+        "Margaret Thatcher",
+        "Theresa May",
+        "Barbara Castle",
+        "Nancy Astor"
+      ],
+      "answer": 0,
+      "explanation": "She served from 1979 to 1990."
+    },
+    {
+      "id": "hist-010",
+      "prompt": "In which year did the Battle of Hastings take place?",
+      "options": [
+        "1016",
+        "1066",
+        "1166",
+        "1215"
+      ],
+      "answer": 1,
+      "explanation": "William of Normandy defeated Harold II."
+    }
+  ]
+}

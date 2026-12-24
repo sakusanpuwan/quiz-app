@@ -1,0 +1,125 @@
+{
+  "genre": "Geography",
+  "questions": [
+    {
+      "id": "geo-001",
+      "prompt": "What is the capital of Australia?",
+      "options": [
+        "Canberra",
+        "Sydney",
+        "Melbourne",
+        "Perth"
+      ],
+      "answer": 0,
+      "explanation": "Canberra was chosen as a compromise between Sydney and Melbourne."
+    },
+    {
+      "id": "geo-002",
+      "prompt": "Which is the largest ocean?",
+      "options": [
+        "Atlantic",
+        "Pacific",
+        "Indian",
+        "Arctic"
+      ],
+      "answer": 1,
+      "explanation": "It covers more area than all the land on Earth."
+    },
+    {
+      "id": "geo-003",
+      "prompt": "Which mountain is the highest above sea level?",
+      "options": [
+        "K2",
+        "Kilimanjaro",
+        "Everest",
+        "Denali"
+      ],
+      "answer": 2,
+      "explanation": "It is about 8,849 m high."
+    },
+    {
+      "id": "geo-004",
+      "prompt": "What is the capital of Canada?",
+      "options": [
+        "Toronto",
+        "Vancouver",
+        "Montreal",
+        "Ottawa"
+      ],
+      "answer": 3,
+      "explanation": "Ottawa is in Ontario, near the border with Quebec."
+    },
+    {
+      "id": "geo-005",
+      "prompt": "Which country has a maple leaf on its flag?",
+      "options": [
+        "Canada",
+        "Austria",
+        "Peru",
+        "Lebanon"
+      ],
+      "answer": 0,
+      "explanation": "Lebanon's flag shows a cedar."
+    },
+    {
+      "id": "geo-006",
+      "prompt": "Which river flows through Paris?",
+      "options": [
+        "Loire",
+        "Seine",
+        "Rhône",
+        "Thames"
+      ],
+      "answer": 1,
+      "explanation": "The Loire is longer but does not pass through Paris."
+    },
+    {
+      "id": "geo-007",
+      "prompt": "Which is the largest country by area?",
+      "options": [
+        "Canada",
+        "China",
+        "Russia",
+        "United States"
+      ],
+      "answer": 2,
+      "explanation": "It spans Europe and Asia."
+    },
+    {
+      "id": "geo-008",
+      "prompt": "In which country is the city of Marrakesh?",
+      "options": [
+        "Egypt",
+        "Tunisia",
+        "Algeria",
+        "Morocco"
+      ],
+      "answer": 3,
+      "explanation": "It lies near the Atlas Mountains."
+    },
+    {
+      "id": "geo-009",
+      "prompt": "Which line of latitude is at 0 degrees?",
+      "options": [
+        "Equator",
+        "Tropic of Cancer",
+        "Prime Meridian",
+        "Arctic Circle"
+      ],
+      "answer": 0,
+      "explanation": "The Prime Meridian is 0 degrees of longitude."
+    },
+    {
+      "id": "geo-010",
+      "prompt": "What is the capital of Japan?",
+      "options": [
+        "Kyoto",
+        "Tokyo",
+        "Osaka",
+        "Nagoya"
+      ],
+      "answer": 1,
+      "explanation": "Kyoto was the earlier imperial capital."
+    }
+  ]
+}
