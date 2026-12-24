@@ -41,3 +41,13 @@ Read in this order: `scripts/pack.ts`, `src/lib/packs.ts`, `db.ts`, `sync.ts`, `
 - The app shows saved questions first, then checks for a newer bank. This is "offline first".
 
 **Try it:** add a question to `content/science.json`, run `npm run pack`, reload, and watch it arrive. In the browser's developer tools, look under Application, then IndexedDB.
+
+## Stage 4: installable and offline
+Read `vite.config.ts`, then `src/Updater.tsx`.
+
+- A **service worker** is a script the browser keeps running between your app and the network. It serves a saved copy of the app, so it opens with no connection.
+- The **web manifest** gives the name, icons and full-screen display used on the Home Screen.
+- Two kinds of storage: the service worker's cache holds the app; IndexedDB holds the questions.
+- A new version downloads in the background and waits until you tap the banner.
+
+**Try it:** `npm run build`, `npm run preview`, open the page, stop the server with Ctrl+C, then reload.

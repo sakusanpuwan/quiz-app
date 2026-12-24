@@ -1,32 +1,27 @@
-# React + TypeScript + Vite
+# Quiz
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An offline quiz app for iPhone, built with React and TypeScript.
 
-Currently, two official plugins are available:
+## Run it on your computer
+- `npm install` (first time only)
+- `npm run dev` to work on it
+- `npm test` to run the tests
+- `npm run build` then `npm run preview` to try the published version, including offline use
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Questions live in `content/`. After editing them while the dev server is running, run `npm run pack`.
 
-## React Compiler
+## Publish it (once)
+1. Create an empty repository on GitHub and push the `main` branch to it.
+2. In Cloudflare, create a Pages project from that repository. Build command `npm run build`, output directory `dist`.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Every later push to `main` publishes automatically.
 
-## Expanding the Oxlint configuration
+The published site, including the questions in `content/`, can be read by anyone who has its address.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+## Install on the iPhone
+1. Open the site address in **Safari**.
+2. Tap Share, then **Add to Home Screen**.
+3. Open it **from the new icon while online**, so it downloads the questions.
+4. Turn on Airplane Mode and reopen it to check.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Removing the icon deletes the app's data.

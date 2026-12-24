@@ -11,7 +11,8 @@
     "test": "vitest run",
     "pack": "tsx scripts/pack.ts",
     "predev": "npm run pack",
-    "prebuild": "npm run pack"
+    "prebuild": "npm run pack",
+    "icons": "tsx scripts/icons.ts"
   },
   "dependencies": {
     "@fontsource/space-grotesk": "^5.3.1",
@@ -34,6 +35,7 @@
     "tsx": "^4.23.16",
     "typescript": "~7.1.2",
     "vite": "^8.4.5",
+    "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.1.2"
   }
 }
