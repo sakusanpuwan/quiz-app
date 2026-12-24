@@ -1,12 +1,12 @@
 import { useState } from 'react'
-import { imageUrl } from '../lib/bank'
 import { pickNext, shuffleOptions } from '../lib/picker'
 import type { QuestionFile } from '../lib/schema'
+import QuestionImage, { type GetImage } from './QuestionImage'
 import styles from './screens.module.css'
 
-type Props = { genres: QuestionFile[]; onClose: () => void }
+type Props = { genres: QuestionFile[]; getImage: GetImage; onClose: () => void }
 
-export default function Quiz({ genres, onClose }: Props) {
+export default function Quiz({ genres, getImage, onClose }: Props) {
   const pool = genres.flatMap((g) => g.questions)
   const next = (previousId?: string) => shuffleOptions(pickNext(pool, previousId))
 
@@ -26,7 +26,7 @@ export default function Quiz({ genres, onClose }: Props) {
         {genre}
       </header>
 
-      {question.image && <img className={styles.image} src={imageUrl(question.image)} alt="Question picture" />}
+      {question.image && <QuestionImage key={question.id} name={question.image} getImage={getImage} />}
       <h2 className={styles.heading}>{question.prompt}</h2>
 
       {question.options.map((option, i) => {

@@ -40,3 +40,10 @@ export function parseQuestionFile(data: unknown): QuestionFile {
   if (!result.success) throw new Error(z.prettifyError(result.error))
   return result.data
 }
+
+/** The list of files in the published bank, written by scripts/pack.ts. */
+export type BankIndex = {
+  version: string
+  packs: { genre: string; file: string }[]
+  images: { name: string; hash: string }[]
+}

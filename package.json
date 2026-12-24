@@ -8,10 +8,14 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "test": "vitest run"
+    "test": "vitest run",
+    "pack": "tsx scripts/pack.ts",
+    "predev": "npm run pack",
+    "prebuild": "npm run pack"
   },
   "dependencies": {
     "@fontsource/space-grotesk": "^5.3.1",
+    "dexie": "^4.4.7",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "zod": "^4.6.7"
@@ -23,8 +27,11 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
+    "fake-indexeddb": "^6.2.9",
     "jsdom": "^29.1.1",
     "oxlint": "^1.98.0",
+    "sharp": "^0.35.6",
+    "tsx": "^4.23.16",
     "typescript": "~7.1.2",
     "vite": "^8.4.5",
     "vitest": "^5.1.2"

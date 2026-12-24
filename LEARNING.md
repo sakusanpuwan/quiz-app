@@ -29,3 +29,15 @@ Read `src/App.tsx`, then `src/screens/Home.tsx` and `Quiz.tsx`.
 - The screen tests find buttons by their visible names and click them, as you would.
 
 **Try it:** with `npm run dev` running, change `--primary` in `src/theme.css` and save. The page updates at once.
+
+## Stage 3: compressed packs and the database
+Read in this order: `scripts/pack.ts`, `src/lib/packs.ts`, `db.ts`, `sync.ts`, `src/Root.tsx`.
+
+- `npm run pack` turns `content/` into `public/bank/`: one gzipped pack per genre and WebP pictures. It runs by itself before `npm run dev` and `npm run build`. If the dev server is already running, run it after editing questions, then reload.
+- **async/await:** slow work (network, database) returns a *promise*. `await` pauses that function, not the whole page.
+- **IndexedDB** is a database inside the browser. Dexie wraps it.
+- **Transaction:** all the writes happen or none do, so a dropped connection cannot leave half a bank.
+- **useEffect** runs after the screen is drawn, for work such as loading. The function it returns cleans up.
+- The app shows saved questions first, then checks for a newer bank. This is "offline first".
+
+**Try it:** add a question to `content/science.json`, run `npm run pack`, reload, and watch it arrive. In the browser's developer tools, look under Application, then IndexedDB.
