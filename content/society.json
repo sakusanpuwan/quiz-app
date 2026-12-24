@@ -1,0 +1,837 @@
+{
+  "genre": "Society",
+  "questions": [
+    {
+      "id": "soc-001",
+      "prompt": "What is the term for the split of government into legislative, executive and judicial branches?",
+      "options": [
+        "Separation of powers",
+        "Federalism",
+        "Devolution",
+        "Rule of law"
+      ],
+      "answer": 0,
+      "explanation": "Montesquieu is closely associated with the idea."
+    },
+    {
+      "id": "soc-002",
+      "prompt": "Which branch of government interprets the law?",
+      "options": [
+        "Judiciary",
+        "Legislature",
+        "Executive",
+        "Civil service"
+      ],
+      "answer": 0,
+      "explanation": "Courts decide what laws mean."
+    },
+    {
+      "id": "soc-003",
+      "prompt": "What are the two Houses of the UK Parliament?",
+      "options": [
+        "Commons and Lords",
+        "Senate and Assembly",
+        "Commons and Senate",
+        "Lords and Congress"
+      ],
+      "answer": 0,
+      "explanation": "The monarch is also formally part of Parliament."
+    },
+    {
+      "id": "soc-004",
+      "prompt": "Who normally becomes UK Prime Minister?",
+      "options": [
+        "The person who can command a majority in the Commons",
+        "The winner of a national vote for PM",
+        "The longest-serving MP",
+        "Whoever the Lords elect"
+      ],
+      "answer": 0,
+      "explanation": "Usually the leader of the largest party."
+    },
+    {
+      "id": "soc-005",
+      "prompt": "How many members does the US Senate have?",
+      "options": [
+        "100",
+        "50",
+        "435",
+        "538"
+      ],
+      "answer": 0,
+      "explanation": "Each state has two."
+    },
+    {
+      "id": "soc-006",
+      "prompt": "How many voting members are in the US House of Representatives?",
+      "options": [
+        "435",
+        "100",
+        "270",
+        "538"
+      ],
+      "answer": 0,
+      "explanation": "Seats are shared by population."
+    },
+    {
+      "id": "soc-007",
+      "prompt": "How many electoral votes are needed to win the US presidency?",
+      "options": [
+        "270",
+        "218",
+        "300",
+        "269"
+      ],
+      "answer": 0,
+      "explanation": "There are 538 in total."
+    },
+    {
+      "id": "soc-008",
+      "prompt": "What is a system where power is shared between national and regional governments?",
+      "options": [
+        "Federalism",
+        "Unitarism",
+        "Autocracy",
+        "Oligarchy"
+      ],
+      "answer": 0,
+      "explanation": "Germany, India and the US are examples."
+    },
+    {
+      "id": "soc-009",
+      "prompt": "What is a proposed law called before it is passed?",
+      "options": [
+        "Bill",
+        "Act",
+        "Statute",
+        "Decree"
+      ],
+      "answer": 0,
+      "explanation": "Once passed it becomes an Act."
+    },
+    {
+      "id": "soc-010",
+      "prompt": "In the UK, what is the final stage for a bill to become law?",
+      "options": [
+        "Royal Assent",
+        "Third Reading",
+        "Committee stage",
+        "Cabinet approval"
+      ],
+      "answer": 0,
+      "explanation": "It is a formality today."
+    },
+    {
+      "id": "soc-011",
+      "prompt": "What is a vote by the whole electorate on a single question?",
+      "options": [
+        "Referendum",
+        "By-election",
+        "Primary",
+        "Caucus"
+      ],
+      "answer": 0,
+      "explanation": "The UK held one on EU membership in 2016."
+    },
+    {
+      "id": "soc-012",
+      "prompt": "Which voting system gives seats roughly in line with each party's share of votes?",
+      "options": [
+        "Proportional representation",
+        "First past the post",
+        "Electoral college",
+        "Block voting"
+      ],
+      "answer": 0,
+      "explanation": "Many European countries use it."
+    },
+    {
+      "id": "soc-013",
+      "prompt": "What is an election held to fill one vacant seat between general elections?",
+      "options": [
+        "By-election",
+        "Runoff",
+        "Primary",
+        "Referendum"
+      ],
+      "answer": 0,
+      "explanation": "In the US it is usually called a special election."
+    },
+    {
+      "id": "soc-014",
+      "prompt": "What is the group of senior ministers who decide government policy called?",
+      "options": [
+        "Cabinet",
+        "Caucus",
+        "Quorum",
+        "Senate"
+      ],
+      "answer": 0,
+      "explanation": "The Prime Minister chairs it."
+    },
+    {
+      "id": "soc-015",
+      "prompt": "In which city is the European Parliament's official seat?",
+      "options": [
+        "Strasbourg",
+        "Brussels",
+        "Luxembourg",
+        "Geneva"
+      ],
+      "answer": 0,
+      "explanation": "Much committee work happens in Brussels."
+    },
+    {
+      "id": "soc-016",
+      "prompt": "How many permanent members does the UN Security Council have?",
+      "options": [
+        "5",
+        "10",
+        "15",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "China, France, Russia, the UK and the US."
+    },
+    {
+      "id": "soc-017",
+      "prompt": "What is rule by a small group called?",
+      "options": [
+        "Oligarchy",
+        "Monarchy",
+        "Democracy",
+        "Theocracy"
+      ],
+      "answer": 0,
+      "explanation": "From the Greek for \"rule by few\"."
+    },
+    {
+      "id": "soc-018",
+      "prompt": "What is rule by religious leaders called?",
+      "options": [
+        "Theocracy",
+        "Autocracy",
+        "Technocracy",
+        "Meritocracy"
+      ],
+      "answer": 0,
+      "explanation": "God or religious law is held to be the authority."
+    },
+    {
+      "id": "soc-019",
+      "prompt": "What is a very long speech used to block or delay a vote called?",
+      "options": [
+        "Filibuster",
+        "Veto",
+        "Whip",
+        "Quorum"
+      ],
+      "answer": 0,
+      "explanation": "It is well known in the US Senate."
+    },
+    {
+      "id": "soc-020",
+      "prompt": "What does a party whip do?",
+      "options": [
+        "Makes sure members vote with the party",
+        "Chairs debates",
+        "Counts election ballots",
+        "Writes the budget"
+      ],
+      "answer": 0,
+      "explanation": "The Speaker chairs debates."
+    },
+    {
+      "id": "soc-021",
+      "prompt": "The UK has a single codified written constitution.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Its constitution is spread across statutes, case law and conventions."
+    },
+    {
+      "id": "soc-022",
+      "prompt": "The US President can veto a bill passed by Congress.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Congress can override it with two-thirds in both chambers."
+    },
+    {
+      "id": "soc-023",
+      "prompt": "Members of the UK House of Lords are elected by the public.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "They are mainly appointed."
+    },
+    {
+      "id": "soc-024",
+      "prompt": "Australia has compulsory voting in federal elections.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Eligible citizens can be fined for not voting."
+    },
+    {
+      "id": "soc-025",
+      "prompt": "The International Court of Justice sits in The Hague.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "It is the principal judicial organ of the UN."
+    },
+    {
+      "id": "soc-026",
+      "prompt": "What does GDP stand for?",
+      "options": [
+        "Gross Domestic Product",
+        "General Domestic Price",
+        "Gross Debt Payment",
+        "Government Development Plan"
+      ],
+      "answer": 0,
+      "explanation": "It measures the value of output in a country."
+    },
+    {
+      "id": "soc-027",
+      "prompt": "What is a general rise in prices over time called?",
+      "options": [
+        "Inflation",
+        "Deflation",
+        "Recession",
+        "Stagnation"
+      ],
+      "answer": 0,
+      "explanation": "It reduces the buying power of money."
+    },
+    {
+      "id": "soc-028",
+      "prompt": "A recession is commonly defined as how many consecutive quarters of falling GDP?",
+      "options": [
+        "Two",
+        "One",
+        "Three",
+        "Four"
+      ],
+      "answer": 0,
+      "explanation": "This is a rule of thumb, not the only definition."
+    },
+    {
+      "id": "soc-029",
+      "prompt": "Who wrote The Wealth of Nations?",
+      "options": [
+        "Adam Smith",
+        "John Maynard Keynes",
+        "Karl Marx",
+        "David Ricardo"
+      ],
+      "answer": 0,
+      "explanation": "It was published in 1776."
+    },
+    {
+      "id": "soc-030",
+      "prompt": "Which economist argued governments should spend to fight recessions?",
+      "options": [
+        "John Maynard Keynes",
+        "Milton Friedman",
+        "Friedrich Hayek",
+        "Adam Smith"
+      ],
+      "answer": 0,
+      "explanation": "His General Theory appeared in 1936."
+    },
+    {
+      "id": "soc-031",
+      "prompt": "What is the value of the next best alternative you give up called?",
+      "options": [
+        "Opportunity cost",
+        "Sunk cost",
+        "Marginal cost",
+        "Fixed cost"
+      ],
+      "answer": 0,
+      "explanation": "Every choice has one."
+    },
+    {
+      "id": "soc-032",
+      "prompt": "If demand rises and supply stays the same, what usually happens to price?",
+      "options": [
+        "It rises",
+        "It falls",
+        "It stays fixed",
+        "It drops to zero"
+      ],
+      "answer": 0,
+      "explanation": "Buyers compete for the same quantity."
+    },
+    {
+      "id": "soc-033",
+      "prompt": "What is a market with a single seller called?",
+      "options": [
+        "Monopoly",
+        "Oligopoly",
+        "Monopsony",
+        "Duopoly"
+      ],
+      "answer": 0,
+      "explanation": "A monopsony has a single buyer."
+    },
+    {
+      "id": "soc-034",
+      "prompt": "Who usually sets a country's base interest rate?",
+      "options": [
+        "The central bank",
+        "The stock exchange",
+        "The tax office",
+        "Commercial banks"
+      ],
+      "answer": 0,
+      "explanation": "For example, the Bank of England."
+    },
+    {
+      "id": "soc-035",
+      "prompt": "What is a tax on imported goods called?",
+      "options": [
+        "Tariff",
+        "Subsidy",
+        "Quota",
+        "Excise"
+      ],
+      "answer": 0,
+      "explanation": "A quota limits quantity instead."
+    },
+    {
+      "id": "soc-036",
+      "prompt": "What is money paid by government to lower the cost of producing something?",
+      "options": [
+        "Subsidy",
+        "Tariff",
+        "Levy",
+        "Dividend"
+      ],
+      "answer": 0,
+      "explanation": "Farming often receives them."
+    },
+    {
+      "id": "soc-037",
+      "prompt": "What is it called when a government spends more than it receives in a year?",
+      "options": [
+        "Budget deficit",
+        "Trade deficit",
+        "National debt",
+        "Surplus"
+      ],
+      "answer": 0,
+      "explanation": "Debt is the total built up over time."
+    },
+    {
+      "id": "soc-038",
+      "prompt": "What does a share in a company represent?",
+      "options": [
+        "Part ownership",
+        "A loan to the company",
+        "An insurance policy",
+        "A tax credit"
+      ],
+      "answer": 0,
+      "explanation": "A bond is a loan."
+    },
+    {
+      "id": "soc-039",
+      "prompt": "What is spreading investments to reduce risk called?",
+      "options": [
+        "Diversification",
+        "Leverage",
+        "Arbitrage",
+        "Speculation"
+      ],
+      "answer": 0,
+      "explanation": "Losses in one area may be offset by others."
+    },
+    {
+      "id": "soc-040",
+      "prompt": "What is interest earned on both the original sum and past interest?",
+      "options": [
+        "Compound interest",
+        "Simple interest",
+        "Flat interest",
+        "Nominal interest"
+      ],
+      "answer": 0,
+      "explanation": "It grows faster over time."
+    },
+    {
+      "id": "soc-041",
+      "prompt": "The \"invisible hand\" is associated with which thinker?",
+      "options": [
+        "Adam Smith",
+        "Karl Marx",
+        "Thomas Malthus",
+        "John Stuart Mill"
+      ],
+      "answer": 0,
+      "explanation": "It describes self-interest producing wider benefits."
+    },
+    {
+      "id": "soc-042",
+      "prompt": "What is falling prices across an economy called?",
+      "options": [
+        "Deflation",
+        "Disinflation",
+        "Stagflation",
+        "Devaluation"
+      ],
+      "answer": 0,
+      "explanation": "Disinflation means inflation is slowing."
+    },
+    {
+      "id": "soc-043",
+      "prompt": "What combines high inflation with slow growth?",
+      "options": [
+        "Stagflation",
+        "Hyperinflation",
+        "Deflation",
+        "Boom"
+      ],
+      "answer": 0,
+      "explanation": "It was seen in the 1970s."
+    },
+    {
+      "id": "soc-044",
+      "prompt": "Disinflation means prices are falling.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Prices are still rising, only more slowly."
+    },
+    {
+      "id": "soc-045",
+      "prompt": "A progressive tax takes a larger share of income from higher earners.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Many income taxes work this way."
+    },
+    {
+      "id": "soc-046",
+      "prompt": "A country's currency getting stronger makes its exports cheaper abroad.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Exports become more expensive to foreign buyers."
+    },
+    {
+      "id": "soc-047",
+      "prompt": "Who was the teacher of Plato?",
+      "options": [
+        "Socrates",
+        "Aristotle",
+        "Pythagoras",
+        "Epicurus"
+      ],
+      "answer": 0,
+      "explanation": "Plato in turn taught Aristotle."
+    },
+    {
+      "id": "soc-048",
+      "prompt": "Who said \"I think, therefore I am\"?",
+      "options": [
+        "René Descartes",
+        "John Locke",
+        "David Hume",
+        "Immanuel Kant"
+      ],
+      "answer": 0,
+      "explanation": "It appears as \"cogito, ergo sum\"."
+    },
+    {
+      "id": "soc-049",
+      "prompt": "Which branch of philosophy studies knowledge?",
+      "options": [
+        "Epistemology",
+        "Ethics",
+        "Metaphysics",
+        "Aesthetics"
+      ],
+      "answer": 0,
+      "explanation": "From the Greek episteme."
+    },
+    {
+      "id": "soc-050",
+      "prompt": "Which branch of philosophy studies the nature of beauty and art?",
+      "options": [
+        "Aesthetics",
+        "Logic",
+        "Ontology",
+        "Ethics"
+      ],
+      "answer": 0,
+      "explanation": "It also covers taste."
+    },
+    {
+      "id": "soc-051",
+      "prompt": "Which theory judges actions by whether they maximise overall happiness?",
+      "options": [
+        "Utilitarianism",
+        "Deontology",
+        "Virtue ethics",
+        "Nihilism"
+      ],
+      "answer": 0,
+      "explanation": "Bentham and Mill developed it."
+    },
+    {
+      "id": "soc-052",
+      "prompt": "Who formulated the categorical imperative?",
+      "options": [
+        "Immanuel Kant",
+        "Jeremy Bentham",
+        "Friedrich Nietzsche",
+        "Aristotle"
+      ],
+      "answer": 0,
+      "explanation": "Act only on rules you could will as universal."
+    },
+    {
+      "id": "soc-053",
+      "prompt": "Who wrote The Republic?",
+      "options": [
+        "Plato",
+        "Aristotle",
+        "Cicero",
+        "Thomas More"
+      ],
+      "answer": 0,
+      "explanation": "It asks what justice is."
+    },
+    {
+      "id": "soc-054",
+      "prompt": "Which school taught calm acceptance of what you cannot control?",
+      "options": [
+        "Stoicism",
+        "Hedonism",
+        "Cynicism",
+        "Skepticism"
+      ],
+      "answer": 0,
+      "explanation": "Marcus Aurelius was a Stoic."
+    },
+    {
+      "id": "soc-055",
+      "prompt": "What is an argument that attacks the person rather than the claim?",
+      "options": [
+        "Ad hominem",
+        "Straw man",
+        "Slippery slope",
+        "Red herring"
+      ],
+      "answer": 0,
+      "explanation": "It is a logical fallacy."
+    },
+    {
+      "id": "soc-056",
+      "prompt": "What is misrepresenting an opponent's view to attack it called?",
+      "options": [
+        "Straw man",
+        "Ad hominem",
+        "False dilemma",
+        "Circular reasoning"
+      ],
+      "answer": 0,
+      "explanation": "The distorted version is easier to knock down."
+    },
+    {
+      "id": "soc-057",
+      "prompt": "Which principle says to prefer the explanation with the fewest assumptions?",
+      "options": [
+        "Occam's razor",
+        "Hume's fork",
+        "Pascal's wager",
+        "Gödel's theorem"
+      ],
+      "answer": 0,
+      "explanation": "It is a guide, not a proof."
+    },
+    {
+      "id": "soc-058",
+      "prompt": "Who wrote Leviathan, arguing for a strong sovereign?",
+      "options": [
+        "Thomas Hobbes",
+        "John Locke",
+        "Rousseau",
+        "Montesquieu"
+      ],
+      "answer": 0,
+      "explanation": "He described life without government as nasty, brutish and short."
+    },
+    {
+      "id": "soc-059",
+      "prompt": "Who wrote \"God is dead\"?",
+      "options": [
+        "Friedrich Nietzsche",
+        "Karl Marx",
+        "Jean-Paul Sartre",
+        "Søren Kierkegaard"
+      ],
+      "answer": 0,
+      "explanation": "It is a comment on the decline of religious authority."
+    },
+    {
+      "id": "soc-060",
+      "prompt": "Which movement is Jean-Paul Sartre most associated with?",
+      "options": [
+        "Existentialism",
+        "Empiricism",
+        "Scholasticism",
+        "Pragmatism"
+      ],
+      "answer": 0,
+      "explanation": "He held that existence precedes essence."
+    },
+    {
+      "id": "soc-061",
+      "prompt": "The trolley problem is a thought experiment mainly in which field?",
+      "options": [
+        "Ethics",
+        "Logic",
+        "Aesthetics",
+        "Epistemology"
+      ],
+      "answer": 0,
+      "explanation": "It tests intuitions about harm."
+    },
+    {
+      "id": "soc-062",
+      "prompt": "Who proposed the allegory of the cave?",
+      "options": [
+        "Plato",
+        "Aristotle",
+        "Socrates' accusers",
+        "Descartes"
+      ],
+      "answer": 0,
+      "explanation": "Prisoners mistake shadows for reality."
+    },
+    {
+      "id": "soc-063",
+      "prompt": "John Locke described the mind at birth as what?",
+      "options": [
+        "A blank slate",
+        "A locked box",
+        "A mirror of God",
+        "A set of innate ideas"
+      ],
+      "answer": 0,
+      "explanation": "He argued knowledge comes from experience."
+    },
+    {
+      "id": "soc-064",
+      "prompt": "Which Chinese thinker's teachings are collected in the Analects?",
+      "options": [
+        "Confucius",
+        "Laozi",
+        "Sun Tzu",
+        "Mencius"
+      ],
+      "answer": 0,
+      "explanation": "They stress virtue and proper conduct."
+    },
+    {
+      "id": "soc-065",
+      "prompt": "Empiricism holds that knowledge comes mainly from sense experience.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Rationalism stresses reason instead."
+    },
+    {
+      "id": "soc-066",
+      "prompt": "A valid argument always has a true conclusion.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Validity only guarantees truth if the premises are true."
+    },
+    {
+      "id": "soc-067",
+      "prompt": "What is it called when a court checks whether government action is lawful?",
+      "options": [
+        "Judicial review",
+        "Impeachment",
+        "Referendum",
+        "Prorogation"
+      ],
+      "answer": 0,
+      "explanation": "It limits the power of the executive."
+    },
+    {
+      "id": "soc-068",
+      "prompt": "What is formally charging a high official with misconduct called?",
+      "options": [
+        "Impeachment",
+        "Indictment of state",
+        "Censure",
+        "Recall"
+      ],
+      "answer": 0,
+      "explanation": "Removal needs a further step in the US."
+    },
+    {
+      "id": "soc-069",
+      "prompt": "What is the minimum number of members needed for a meeting to make decisions?",
+      "options": [
+        "Quorum",
+        "Majority",
+        "Caucus",
+        "Mandate"
+      ],
+      "answer": 0,
+      "explanation": "Without it, business cannot proceed."
+    },
+    {
+      "id": "soc-070",
+      "prompt": "What is the total value of exports minus imports called?",
+      "options": [
+        "Trade balance",
+        "Budget balance",
+        "Exchange rate",
+        "Money supply"
+      ],
+      "answer": 0,
+      "explanation": "A negative value is a trade deficit."
+    },
+    {
+      "id": "soc-071",
+      "prompt": "What is the price of one currency in terms of another?",
+      "options": [
+        "Exchange rate",
+        "Interest rate",
+        "Inflation rate",
+        "Tariff"
+      ],
+      "answer": 0,
+      "explanation": "It changes with supply and demand."
+    }
+  ]
+}

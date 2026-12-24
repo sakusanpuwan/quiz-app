@@ -133,6 +133,1194 @@
       "answer": 1,
       "explanation": "A red disc on white represents the sun.",
       "image": "flag-japan.svg"
+    },
+    {
+      "id": "geo-012",
+      "prompt": "What is the longest river in South America?",
+      "options": [
+        "Amazon",
+        "Orinoco",
+        "Paraná",
+        "São Francisco"
+      ],
+      "answer": 0,
+      "explanation": "It carries more water than any other river."
+    },
+    {
+      "id": "geo-013",
+      "prompt": "Which is the largest hot desert in the world?",
+      "options": [
+        "Sahara",
+        "Arabian",
+        "Gobi",
+        "Kalahari"
+      ],
+      "answer": 0,
+      "explanation": "Antarctica is a larger cold desert."
+    },
+    {
+      "id": "geo-014",
+      "prompt": "What is the smallest country in the world by area?",
+      "options": [
+        "Vatican City",
+        "Monaco",
+        "San Marino",
+        "Liechtenstein"
+      ],
+      "answer": 0,
+      "explanation": "About 0.5 square kilometres."
+    },
+    {
+      "id": "geo-015",
+      "prompt": "Which strait separates Spain from Morocco?",
+      "options": [
+        "Strait of Gibraltar",
+        "Bosphorus",
+        "Strait of Hormuz",
+        "Bering Strait"
+      ],
+      "answer": 0,
+      "explanation": "It links the Atlantic and Mediterranean."
+    },
+    {
+      "id": "geo-016",
+      "prompt": "Which mountain range separates Europe from Asia in Russia?",
+      "options": [
+        "Urals",
+        "Alps",
+        "Caucasus",
+        "Carpathians"
+      ],
+      "answer": 0,
+      "explanation": "They run north to south."
+    },
+    {
+      "id": "geo-017",
+      "prompt": "What is the deepest known part of the ocean?",
+      "options": [
+        "Mariana Trench",
+        "Puerto Rico Trench",
+        "Java Trench",
+        "Tonga Trench"
+      ],
+      "answer": 0,
+      "explanation": "It is in the western Pacific."
+    },
+    {
+      "id": "geo-018",
+      "prompt": "Which is the largest island in the world, excluding continents?",
+      "options": [
+        "Greenland",
+        "New Guinea",
+        "Borneo",
+        "Madagascar"
+      ],
+      "answer": 0,
+      "explanation": "It is part of the Kingdom of Denmark."
+    },
+    {
+      "id": "geo-019",
+      "prompt": "Which lake is the deepest in the world?",
+      "options": [
+        "Lake Baikal",
+        "Lake Superior",
+        "Lake Victoria",
+        "Lake Tanganyika"
+      ],
+      "answer": 0,
+      "explanation": "It is in Siberia."
+    },
+    {
+      "id": "geo-020",
+      "prompt": "Which canal links the Mediterranean and Red Seas?",
+      "options": [
+        "Suez Canal",
+        "Panama Canal",
+        "Kiel Canal",
+        "Corinth Canal"
+      ],
+      "answer": 0,
+      "explanation": "It opened in 1869."
+    },
+    {
+      "id": "geo-021",
+      "prompt": "On which continent is the Atacama Desert?",
+      "options": [
+        "South America",
+        "Africa",
+        "Asia",
+        "Australia"
+      ],
+      "answer": 0,
+      "explanation": "Mostly in Chile."
+    },
+    {
+      "id": "geo-022",
+      "prompt": "Which river flows through Cairo?",
+      "options": [
+        "Nile",
+        "Niger",
+        "Congo",
+        "Euphrates"
+      ],
+      "answer": 0,
+      "explanation": "It flows north."
+    },
+    {
+      "id": "geo-023",
+      "prompt": "Which river flows through London?",
+      "options": [
+        "Thames",
+        "Severn",
+        "Mersey",
+        "Trent"
+      ],
+      "answer": 0,
+      "explanation": "The Severn is longer."
+    },
+    {
+      "id": "geo-024",
+      "prompt": "Which country has the most land borders along with Russia?",
+      "options": [
+        "China",
+        "Brazil",
+        "Germany",
+        "India"
+      ],
+      "answer": 0,
+      "explanation": "Each borders 14 countries."
+    },
+    {
+      "id": "geo-025",
+      "prompt": "What is the highest mountain in Africa?",
+      "options": [
+        "Kilimanjaro",
+        "Mount Kenya",
+        "Atlas",
+        "Elgon"
+      ],
+      "answer": 0,
+      "explanation": "It is in Tanzania."
+    },
+    {
+      "id": "geo-026",
+      "prompt": "Which imaginary line roughly follows 180 degrees longitude?",
+      "options": [
+        "International Date Line",
+        "Prime Meridian",
+        "Equator",
+        "Tropic of Capricorn"
+      ],
+      "answer": 0,
+      "explanation": "It zigzags around countries."
+    },
+    {
+      "id": "geo-027",
+      "prompt": "Which US state is the largest by area?",
+      "options": [
+        "Alaska",
+        "Liberia",
+        "California",
+        "Montana"
+      ],
+      "answer": 0,
+      "explanation": "It is more than twice Texas."
+    },
+    {
+      "id": "geo-028",
+      "prompt": "The lowest exposed land on Earth is on the shore of which body of water?",
+      "options": [
+        "Dead Sea",
+        "Caspian Sea",
+        "Black Sea",
+        "Red Sea"
+      ],
+      "answer": 0,
+      "explanation": "Its shore is over 400 m below sea level."
+    },
+    {
+      "id": "geo-029",
+      "prompt": "Which is the only continent with no permanent residents?",
+      "options": [
+        "Antarctica",
+        "Australia",
+        "Europe",
+        "South America"
+      ],
+      "answer": 0,
+      "explanation": "Researchers stay temporarily."
+    },
+    {
+      "id": "geo-030",
+      "prompt": "Iceland sits on the boundary of which two plates?",
+      "options": [
+        "North American and Eurasian",
+        "Pacific and Nazca",
+        "African and Arabian",
+        "Indian and Australian"
+      ],
+      "answer": 0,
+      "explanation": "The plates are moving apart."
+    },
+    {
+      "id": "geo-031",
+      "prompt": "Which country is both in Europe and Asia and contains Istanbul?",
+      "options": [
+        "Turkey",
+        "Greece",
+        "Georgia",
+        "Cyprus"
+      ],
+      "answer": 0,
+      "explanation": "The Bosphorus divides the city."
+    },
+    {
+      "id": "geo-032",
+      "prompt": "The Nile flows from south to north.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "It empties into the Mediterranean."
+    },
+    {
+      "id": "geo-033",
+      "prompt": "Australia is wider than the Moon's diameter.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "About 4,000 km against about 3,475 km."
+    },
+    {
+      "id": "geo-034",
+      "prompt": "The Sahara is the largest desert of any kind.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Antarctica is larger."
+    },
+    {
+      "id": "geo-035",
+      "prompt": "Africa is the largest continent.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Asia is larger."
+    },
+    {
+      "id": "geo-036",
+      "prompt": "Alaska is further west than Hawaii.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "The Aleutian Islands reach far west."
+    },
+    {
+      "id": "geo-037",
+      "prompt": "Brazil borders Chile.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Ecuador and Chile are the South American states it does not border."
+    },
+    {
+      "id": "geo-038",
+      "prompt": "The Danube flows through more than one capital city.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Vienna, Bratislava, Budapest and Belgrade."
+    },
+    {
+      "id": "geo-039",
+      "prompt": "Mount Everest is on the border of Nepal and China.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "The summit line follows the border."
+    },
+    {
+      "id": "geo-040",
+      "prompt": "The Atlantic Ocean is slowly getting wider.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Plates spread apart along the Mid-Atlantic Ridge."
+    },
+    {
+      "id": "geo-041",
+      "prompt": "Greenland is larger than Australia.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Map projections make it look bigger."
+    },
+    {
+      "id": "geo-042",
+      "prompt": "What is the capital of New Zealand?",
+      "options": [
+        "Wellington",
+        "Auckland",
+        "Christchurch",
+        "Hamilton"
+      ],
+      "answer": 0,
+      "explanation": "Auckland is larger."
+    },
+    {
+      "id": "geo-043",
+      "prompt": "What is the capital of Brazil?",
+      "options": [
+        "Brasília",
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador"
+      ],
+      "answer": 0,
+      "explanation": "It became the capital in 1960."
+    },
+    {
+      "id": "geo-044",
+      "prompt": "What is the capital of Turkey?",
+      "options": [
+        "Ankara",
+        "Istanbul",
+        "Izmir",
+        "Bursa"
+      ],
+      "answer": 0,
+      "explanation": "Chosen in 1923."
+    },
+    {
+      "id": "geo-045",
+      "prompt": "What is the capital of Switzerland, often called its federal city?",
+      "options": [
+        "Bern",
+        "Zurich",
+        "Geneva",
+        "Basel"
+      ],
+      "answer": 0,
+      "explanation": "Zurich is larger."
+    },
+    {
+      "id": "geo-046",
+      "prompt": "What is the capital of Morocco?",
+      "options": [
+        "Rabat",
+        "Casablanca",
+        "Marrakesh",
+        "Fez"
+      ],
+      "answer": 0,
+      "explanation": "Casablanca is the largest city."
+    },
+    {
+      "id": "geo-047",
+      "prompt": "What is the capital of Vietnam?",
+      "options": [
+        "Hanoi",
+        "Ho Chi Minh City",
+        "Da Nang",
+        "Hue"
+      ],
+      "answer": 0,
+      "explanation": "It is in the north."
+    },
+    {
+      "id": "geo-048",
+      "prompt": "What is the capital of Pakistan?",
+      "options": [
+        "Islamabad",
+        "Karachi",
+        "Lahore",
+        "Peshawar"
+      ],
+      "answer": 0,
+      "explanation": "Built as a planned capital."
+    },
+    {
+      "id": "geo-049",
+      "prompt": "What is the capital of Kenya?",
+      "options": [
+        "Nairobi",
+        "Mombasa",
+        "Kisumu",
+        "Nakuru"
+      ],
+      "answer": 0,
+      "explanation": "Mombasa is the main port."
+    },
+    {
+      "id": "geo-050",
+      "prompt": "What is the capital of Argentina?",
+      "options": [
+        "Buenos Aires",
+        "Córdoba",
+        "Rosario",
+        "Mendoza"
+      ],
+      "answer": 0,
+      "explanation": "It sits on the Río de la Plata."
+    },
+    {
+      "id": "geo-051",
+      "prompt": "What is the capital of Norway?",
+      "options": [
+        "Oslo",
+        "Bergen",
+        "Trondheim",
+        "Stavanger"
+      ],
+      "answer": 0,
+      "explanation": "Formerly called Christiania."
+    },
+    {
+      "id": "geo-052",
+      "prompt": "What is the capital of Thailand?",
+      "options": [
+        "Bangkok",
+        "Chiang Mai",
+        "Phuket",
+        "Pattaya"
+      ],
+      "answer": 0,
+      "explanation": "Known in Thai as Krung Thep."
+    },
+    {
+      "id": "geo-053",
+      "prompt": "What is the capital of Peru?",
+      "options": [
+        "Lima",
+        "Cusco",
+        "Arequipa",
+        "Trujillo"
+      ],
+      "answer": 0,
+      "explanation": "Cusco was the Inca capital."
+    },
+    {
+      "id": "geo-054",
+      "prompt": "What is the capital of Egypt?",
+      "options": [
+        "Cairo",
+        "Alexandria",
+        "Giza",
+        "Luxor"
+      ],
+      "answer": 0,
+      "explanation": "It is among Africa's largest cities."
+    },
+    {
+      "id": "geo-055",
+      "prompt": "What is the capital of Saudi Arabia?",
+      "options": [
+        "Riyadh",
+        "Jeddah",
+        "Mecca",
+        "Dammam"
+      ],
+      "answer": 0,
+      "explanation": "It is inland."
+    },
+    {
+      "id": "geo-056",
+      "prompt": "What is the capital of South Korea?",
+      "options": [
+        "Seoul",
+        "Busan",
+        "Incheon",
+        "Daegu"
+      ],
+      "answer": 0,
+      "explanation": "It is on the Han River."
+    },
+    {
+      "id": "geo-057",
+      "prompt": "What is the capital of Poland?",
+      "options": [
+        "Warsaw",
+        "Kraków",
+        "Gdańsk",
+        "Wrocław"
+      ],
+      "answer": 0,
+      "explanation": "Kraków was the earlier capital."
+    },
+    {
+      "id": "geo-058",
+      "prompt": "What is the capital of Portugal?",
+      "options": [
+        "Lisbon",
+        "Porto",
+        "Faro",
+        "Coimbra"
+      ],
+      "answer": 0,
+      "explanation": "It is on the Tagus."
+    },
+    {
+      "id": "geo-059",
+      "prompt": "What is the capital of Austria?",
+      "options": [
+        "Vienna",
+        "Salzburg",
+        "Graz",
+        "Innsbruck"
+      ],
+      "answer": 0,
+      "explanation": "It is on the Danube."
+    },
+    {
+      "id": "geo-060",
+      "prompt": "What is the capital of Cuba?",
+      "options": [
+        "Havana",
+        "Santiago de Cuba",
+        "Varadero",
+        "Trinidad"
+      ],
+      "answer": 0,
+      "explanation": "It is on the north coast."
+    },
+    {
+      "id": "geo-061",
+      "prompt": "What is the capital of Nepal?",
+      "options": [
+        "Kathmandu",
+        "Pokhara",
+        "Lalitpur",
+        "Lhasa"
+      ],
+      "answer": 0,
+      "explanation": "Lhasa is in Tibet."
+    },
+    {
+      "id": "geo-062",
+      "prompt": "What is the capital of Ethiopia?",
+      "options": [
+        "Addis Ababa",
+        "Asmara",
+        "Gondar",
+        "Dire Dawa"
+      ],
+      "answer": 0,
+      "explanation": "Asmara is Eritrea's capital."
+    },
+    {
+      "id": "geo-063",
+      "prompt": "What is the capital of the Philippines?",
+      "options": [
+        "Manila",
+        "Cebu",
+        "Davao",
+        "Makati"
+      ],
+      "answer": 0,
+      "explanation": "It is on Luzon."
+    },
+    {
+      "id": "geo-064",
+      "prompt": "What is the capital of Iran?",
+      "options": [
+        "Tehran",
+        "Isfahan",
+        "Shiraz",
+        "Tabriz"
+      ],
+      "answer": 0,
+      "explanation": "It sits below the Alborz mountains."
+    },
+    {
+      "id": "geo-065",
+      "prompt": "What is the capital of Colombia?",
+      "options": [
+        "Bogotá",
+        "Medellín",
+        "Cali",
+        "Cartagena"
+      ],
+      "answer": 0,
+      "explanation": "It is high in the Andes."
+    },
+    {
+      "id": "geo-066",
+      "prompt": "What is the capital of Ghana?",
+      "options": [
+        "Accra",
+        "Kumasi",
+        "Lagos",
+        "Abidjan"
+      ],
+      "answer": 0,
+      "explanation": "It is on the Gulf of Guinea."
+    },
+    {
+      "id": "geo-067",
+      "prompt": "What is the capital of Finland?",
+      "options": [
+        "Helsinki",
+        "Tampere",
+        "Turku",
+        "Tallinn"
+      ],
+      "answer": 0,
+      "explanation": "Tallinn is Estonia's capital."
+    },
+    {
+      "id": "geo-068",
+      "prompt": "What is the capital of Iceland?",
+      "options": [
+        "Reykjavík",
+        "Akureyri",
+        "Nuuk",
+        "Tórshavn"
+      ],
+      "answer": 0,
+      "explanation": "Nuuk is Greenland's capital."
+    },
+    {
+      "id": "geo-069",
+      "prompt": "What is the capital of Croatia?",
+      "options": [
+        "Zagreb",
+        "Split",
+        "Dubrovnik",
+        "Ljubljana"
+      ],
+      "answer": 0,
+      "explanation": "Ljubljana is Slovenia's capital."
+    },
+    {
+      "id": "geo-070",
+      "prompt": "Sydney is the capital of Australia's state of New South Wales.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "The national capital is Canberra."
+    },
+    {
+      "id": "geo-071",
+      "prompt": "Lagos is the capital of Nigeria.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Abuja became the capital in 1991."
+    },
+    {
+      "id": "geo-072",
+      "prompt": "Which country is shaped like a boot?",
+      "options": [
+        "Italy",
+        "Greece",
+        "Chile",
+        "Portugal"
+      ],
+      "answer": 0,
+      "explanation": "Sicily lies off its toe."
+    },
+    {
+      "id": "geo-073",
+      "prompt": "Which ocean lies between Africa and Australia?",
+      "options": [
+        "Indian",
+        "Pacific",
+        "Atlantic",
+        "Arctic"
+      ],
+      "answer": 0,
+      "explanation": "It is the third largest."
+    },
+    {
+      "id": "geo-flag-001",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "France",
+        "Netherlands",
+        "Russia",
+        "Italy"
+      ],
+      "answer": 0,
+      "explanation": "Blue, white and red vertical bands.",
+      "image": "flag-france.svg"
+    },
+    {
+      "id": "geo-flag-002",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Italy",
+        "Mexico",
+        "Hungary",
+        "Iran"
+      ],
+      "answer": 0,
+      "explanation": "Green, white and red vertical bands.",
+      "image": "flag-italy.svg"
+    },
+    {
+      "id": "geo-flag-003",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Germany",
+        "Belgium",
+        "Lithuania",
+        "Austria"
+      ],
+      "answer": 0,
+      "explanation": "Black, red and gold horizontal bands.",
+      "image": "flag-germany.svg"
+    },
+    {
+      "id": "geo-flag-004",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Netherlands",
+        "France",
+        "Russia",
+        "Croatia"
+      ],
+      "answer": 0,
+      "explanation": "Red, white and blue horizontal bands.",
+      "image": "flag-netherlands.svg"
+    },
+    {
+      "id": "geo-flag-005",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Belgium",
+        "Germany",
+        "Romania",
+        "Chad"
+      ],
+      "answer": 0,
+      "explanation": "Black, yellow and red vertical bands.",
+      "image": "flag-belgium.svg"
+    },
+    {
+      "id": "geo-flag-006",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Ireland",
+        "Italy",
+        "India",
+        "Niger"
+      ],
+      "answer": 0,
+      "explanation": "Green, white and orange vertical bands.",
+      "image": "flag-ireland.svg"
+    },
+    {
+      "id": "geo-flag-007",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Austria",
+        "Peru",
+        "Canada",
+        "Denmark"
+      ],
+      "answer": 0,
+      "explanation": "Red, white and red horizontal bands.",
+      "image": "flag-austria.svg"
+    },
+    {
+      "id": "geo-flag-008",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Poland",
+        "Austria",
+        "Malta",
+        "Denmark"
+      ],
+      "answer": 0,
+      "explanation": "White above red.",
+      "image": "flag-poland.svg"
+    },
+    {
+      "id": "geo-flag-009",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Ukraine",
+        "Sweden",
+        "Kazakhstan",
+        "Palau"
+      ],
+      "answer": 0,
+      "explanation": "Blue above yellow.",
+      "image": "flag-ukraine.svg"
+    },
+    {
+      "id": "geo-flag-010",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Estonia",
+        "Latvia",
+        "Finland",
+        "Botswana"
+      ],
+      "answer": 0,
+      "explanation": "Blue, black and white.",
+      "image": "flag-estonia.svg"
+    },
+    {
+      "id": "geo-flag-011",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Lithuania",
+        "Bolivia",
+        "Ghana",
+        "Latvia"
+      ],
+      "answer": 0,
+      "explanation": "Yellow, green and red.",
+      "image": "flag-lithuania.svg"
+    },
+    {
+      "id": "geo-flag-012",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Hungary",
+        "Italy",
+        "Bulgaria",
+        "Iran"
+      ],
+      "answer": 0,
+      "explanation": "Red, white and green horizontal bands.",
+      "image": "flag-hungary.svg"
+    },
+    {
+      "id": "geo-flag-013",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Bulgaria",
+        "Hungary",
+        "Russia",
+        "Iran"
+      ],
+      "answer": 0,
+      "explanation": "White, green and red.",
+      "image": "flag-bulgaria.svg"
+    },
+    {
+      "id": "geo-flag-014",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Sweden",
+        "Finland",
+        "Norway",
+        "Ukraine"
+      ],
+      "answer": 0,
+      "explanation": "A yellow Nordic cross on blue.",
+      "image": "flag-sweden.svg"
+    },
+    {
+      "id": "geo-flag-015",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Finland",
+        "Sweden",
+        "Greece",
+        "Iceland"
+      ],
+      "answer": 0,
+      "explanation": "A blue Nordic cross on white.",
+      "image": "flag-finland.svg"
+    },
+    {
+      "id": "geo-flag-016",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Denmark",
+        "Switzerland",
+        "Norway",
+        "Austria"
+      ],
+      "answer": 0,
+      "explanation": "A white Nordic cross on red.",
+      "image": "flag-denmark.svg"
+    },
+    {
+      "id": "geo-flag-017",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Norway",
+        "Iceland",
+        "Denmark",
+        "Finland"
+      ],
+      "answer": 0,
+      "explanation": "A blue cross edged white on red.",
+      "image": "flag-norway.svg"
+    },
+    {
+      "id": "geo-flag-018",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Iceland",
+        "Norway",
+        "Finland",
+        "Sweden"
+      ],
+      "answer": 0,
+      "explanation": "A red cross edged white on blue.",
+      "image": "flag-iceland.svg"
+    },
+    {
+      "id": "geo-flag-019",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Switzerland",
+        "Denmark",
+        "Georgia",
+        "Tonga"
+      ],
+      "answer": 0,
+      "explanation": "A white cross on a red square.",
+      "image": "flag-switzerland.svg"
+    },
+    {
+      "id": "geo-flag-020",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Greece",
+        "Uruguay",
+        "Israel",
+        "Finland"
+      ],
+      "answer": 0,
+      "explanation": "Nine stripes and a white cross.",
+      "image": "flag-greece.svg"
+    },
+    {
+      "id": "geo-flag-021",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Bangladesh",
+        "Japan",
+        "Palau",
+        "Maldives"
+      ],
+      "answer": 0,
+      "explanation": "A red disc on green.",
+      "image": "flag-bangladesh.svg"
+    },
+    {
+      "id": "geo-flag-022",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Thailand",
+        "Costa Rica",
+        "Cambodia",
+        "Laos"
+      ],
+      "answer": 0,
+      "explanation": "Five bands with a wider blue centre.",
+      "image": "flag-thailand.svg"
+    },
+    {
+      "id": "geo-flag-023",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Colombia",
+        "Ecuador",
+        "Venezuela",
+        "Romania"
+      ],
+      "answer": 0,
+      "explanation": "Yellow takes the top half.",
+      "image": "flag-colombia.svg"
+    },
+    {
+      "id": "geo-flag-024",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Nigeria",
+        "Niger",
+        "Ireland",
+        "Pakistan"
+      ],
+      "answer": 0,
+      "explanation": "Green, white and green.",
+      "image": "flag-nigeria.svg"
+    },
+    {
+      "id": "geo-flag-025",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Sierra Leone",
+        "Gabon",
+        "Uzbekistan",
+        "Gambia"
+      ],
+      "answer": 0,
+      "explanation": "Green, white and blue.",
+      "image": "flag-sierra-leone.svg"
+    },
+    {
+      "id": "geo-flag-026",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Gabon",
+        "Sierra Leone",
+        "Rwanda",
+        "Tanzania"
+      ],
+      "answer": 0,
+      "explanation": "Green, yellow and blue.",
+      "image": "flag-gabon.svg"
+    },
+    {
+      "id": "geo-flag-027",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Yemen",
+        "Egypt",
+        "Syria",
+        "Iraq"
+      ],
+      "answer": 0,
+      "explanation": "Plain red, white and black bands.",
+      "image": "flag-yemen.svg"
+    },
+    {
+      "id": "geo-flag-028",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Armenia",
+        "Colombia",
+        "Moldova",
+        "Chad"
+      ],
+      "answer": 0,
+      "explanation": "Red, blue and orange.",
+      "image": "flag-armenia.svg"
+    },
+    {
+      "id": "geo-flag-029",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Vietnam",
+        "China",
+        "Morocco",
+        "Somalia"
+      ],
+      "answer": 0,
+      "explanation": "A gold star on red.",
+      "image": "flag-vietnam.svg"
+    },
+    {
+      "id": "geo-flag-030",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Somalia",
+        "Vietnam",
+        "Israel",
+        "Micronesia"
+      ],
+      "answer": 0,
+      "explanation": "A white star on light blue.",
+      "image": "flag-somalia.svg"
+    },
+    {
+      "id": "geo-flag-031",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Mauritius",
+        "Seychelles",
+        "Comoros",
+        "Cape Verde"
+      ],
+      "answer": 0,
+      "explanation": "Four bands: red, blue, yellow, green.",
+      "image": "flag-mauritius.svg"
+    },
+    {
+      "id": "geo-flag-032",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Botswana",
+        "Estonia",
+        "Argentina",
+        "Fiji"
+      ],
+      "answer": 0,
+      "explanation": "A black band edged white on light blue.",
+      "image": "flag-botswana.svg"
+    },
+    {
+      "id": "geo-flag-033",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Jamaica",
+        "South Africa",
+        "Kenya",
+        "Saint Lucia"
+      ],
+      "answer": 0,
+      "explanation": "A gold saltire with green and black.",
+      "image": "flag-jamaica.svg"
+    },
+    {
+      "id": "geo-flag-034",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Czechia",
+        "Philippines",
+        "Poland",
+        "Slovakia"
+      ],
+      "answer": 0,
+      "explanation": "White and red with a blue triangle.",
+      "image": "flag-czechia.svg"
+    },
+    {
+      "id": "geo-flag-035",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Bahamas",
+        "Sudan",
+        "Jordan",
+        "Palestine"
+      ],
+      "answer": 0,
+      "explanation": "Aquamarine and gold with a black triangle.",
+      "image": "flag-bahamas.svg"
+    },
+    {
+      "id": "geo-flag-036",
+      "prompt": "Which country does this flag belong to?",
+      "options": [
+        "Chile",
+        "Liberia",
+        "Cuba",
+        "Czechia"
+      ],
+      "answer": 0,
+      "explanation": "White and red with a star on blue.",
+      "image": "flag-chile.svg"
     }
   ]
 }

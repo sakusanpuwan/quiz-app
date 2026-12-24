@@ -51,3 +51,11 @@ Read `vite.config.ts`, then `src/Updater.tsx`.
 - A new version downloads in the background and waits until you tap the banner.
 
 **Try it:** `npm run build`, `npm run preview`, open the page, stop the server with Ctrl+C, then reload.
+
+## Stage 5: wrong pile and streak
+Read `src/lib/progress.ts` and `picker.ts` with their tests.
+
+- **Pure functions** take values and return new ones, with no screen or database. That makes the rules easy to test.
+- State is replaced, not edited: `new Map(progress).set(...)`. React notices a new object, not a changed one.
+- **Database migration:** `version(2)` adds the `progress` table and leaves existing data alone.
+- To change the rules, edit `GAP` and `WRONG_SHARE` in `picker.ts`, or `RIGHT_TO_CLEAR` in `progress.ts`.

@@ -120,6 +120,1038 @@
       ],
       "answer": 1,
       "explanation": "Beta cells in the pancreas release it."
+    },
+    {
+      "id": "sci-011",
+      "prompt": "What is the chemical symbol for sodium?",
+      "options": [
+        "Na",
+        "So",
+        "Sd",
+        "S"
+      ],
+      "answer": 0,
+      "explanation": "From the Latin natrium."
+    },
+    {
+      "id": "sci-012",
+      "prompt": "What is the chemical symbol for potassium?",
+      "options": [
+        "K",
+        "P",
+        "Po",
+        "Pt"
+      ],
+      "answer": 0,
+      "explanation": "From the Latin kalium."
+    },
+    {
+      "id": "sci-013",
+      "prompt": "What is the chemical symbol for iron?",
+      "options": [
+        "Fe",
+        "Ir",
+        "In",
+        "I"
+      ],
+      "answer": 0,
+      "explanation": "From the Latin ferrum."
+    },
+    {
+      "id": "sci-014",
+      "prompt": "Which element has atomic number 1?",
+      "options": [
+        "Hydrogen",
+        "Helium",
+        "Oxygen",
+        "Carbon"
+      ],
+      "answer": 0,
+      "explanation": "It has one proton."
+    },
+    {
+      "id": "sci-015",
+      "prompt": "What does the atomic number of an element count?",
+      "options": [
+        "Protons",
+        "Neutrons",
+        "Protons plus neutrons",
+        "Electron shells"
+      ],
+      "answer": 0,
+      "explanation": "It identifies the element."
+    },
+    {
+      "id": "sci-016",
+      "prompt": "Atoms of the same element with different numbers of neutrons are called what?",
+      "options": [
+        "Isotopes",
+        "Isomers",
+        "Ions",
+        "Allotropes"
+      ],
+      "answer": 0,
+      "explanation": "Carbon-12 and carbon-14 are examples."
+    },
+    {
+      "id": "sci-017",
+      "prompt": "What is an atom with an electric charge called?",
+      "options": [
+        "Ion",
+        "Isotope",
+        "Molecule",
+        "Quark"
+      ],
+      "answer": 0,
+      "explanation": "It has gained or lost electrons."
+    },
+    {
+      "id": "sci-018",
+      "prompt": "Which bond involves sharing pairs of electrons?",
+      "options": [
+        "Covalent",
+        "Ionic",
+        "Metallic",
+        "Hydrogen"
+      ],
+      "answer": 0,
+      "explanation": "Water molecules are held together this way."
+    },
+    {
+      "id": "sci-019",
+      "prompt": "What is the main gas responsible for bread rising?",
+      "options": [
+        "Carbon dioxide",
+        "Oxygen",
+        "Nitrogen",
+        "Methane"
+      ],
+      "answer": 0,
+      "explanation": "Yeast releases it."
+    },
+    {
+      "id": "sci-020",
+      "prompt": "What is the chemical formula of table salt?",
+      "options": [
+        "NaCl",
+        "KCl",
+        "NaOH",
+        "CaCO3"
+      ],
+      "answer": 0,
+      "explanation": "It is sodium chloride."
+    },
+    {
+      "id": "sci-021",
+      "prompt": "Diamond and graphite are different forms of which element?",
+      "options": [
+        "Carbon",
+        "Silicon",
+        "Boron",
+        "Sulfur"
+      ],
+      "answer": 0,
+      "explanation": "Such forms are called allotropes."
+    },
+    {
+      "id": "sci-022",
+      "prompt": "Which element is liquid at room temperature along with mercury?",
+      "options": [
+        "Bromine",
+        "Iodine",
+        "Gallium",
+        "Chlorine"
+      ],
+      "answer": 0,
+      "explanation": "Gallium melts at just under 30 °C."
+    },
+    {
+      "id": "sci-023",
+      "prompt": "What does a catalyst do?",
+      "options": [
+        "Speeds a reaction without being used up",
+        "Stops a reaction",
+        "Adds energy as fuel",
+        "Is consumed to form product"
+      ],
+      "answer": 0,
+      "explanation": "It lowers the activation energy."
+    },
+    {
+      "id": "sci-024",
+      "prompt": "What is the pH range of an acid?",
+      "options": [
+        "Below 7",
+        "Above 7",
+        "Exactly 7",
+        "Above 14"
+      ],
+      "answer": 0,
+      "explanation": "This applies at 25 °C."
+    },
+    {
+      "id": "sci-025",
+      "prompt": "Which gas is released when a metal such as zinc reacts with hydrochloric acid?",
+      "options": [
+        "Hydrogen",
+        "Oxygen",
+        "Chlorine",
+        "Carbon dioxide"
+      ],
+      "answer": 0,
+      "explanation": "A zinc salt also forms."
+    },
+    {
+      "id": "sci-026",
+      "prompt": "Which group of the periodic table contains helium and neon?",
+      "options": [
+        "Noble gases",
+        "Halogens",
+        "Alkali metals",
+        "Transition metals"
+      ],
+      "answer": 0,
+      "explanation": "They are very unreactive."
+    },
+    {
+      "id": "sci-027",
+      "prompt": "Who is credited with the first widely accepted periodic table?",
+      "options": [
+        "Dmitri Mendeleev",
+        "John Dalton",
+        "Antoine Lavoisier",
+        "Ernest Rutherford"
+      ],
+      "answer": 0,
+      "explanation": "He left gaps for undiscovered elements."
+    },
+    {
+      "id": "sci-028",
+      "prompt": "What is the change from solid directly to gas called?",
+      "options": [
+        "Sublimation",
+        "Evaporation",
+        "Condensation",
+        "Deposition"
+      ],
+      "answer": 0,
+      "explanation": "Dry ice does this."
+    },
+    {
+      "id": "sci-029",
+      "prompt": "Rusting is an example of oxidation.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Iron reacts with oxygen in the presence of water."
+    },
+    {
+      "id": "sci-030",
+      "prompt": "Water is an element.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "It is a compound of hydrogen and oxygen."
+    },
+    {
+      "id": "sci-031",
+      "prompt": "Alkali metals react vigorously with water.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Reactivity increases down the group."
+    },
+    {
+      "id": "sci-032",
+      "prompt": "A proton has a much smaller mass than an electron.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "A proton is about 1,836 times heavier."
+    },
+    {
+      "id": "sci-033",
+      "prompt": "What is the approximate speed of light in a vacuum?",
+      "options": [
+        "300,000 km per second",
+        "150,000 km per second",
+        "30,000 km per second",
+        "3,000 km per second"
+      ],
+      "answer": 0,
+      "explanation": "About 299,792 km/s."
+    },
+    {
+      "id": "sci-034",
+      "prompt": "What is the SI unit of energy?",
+      "options": [
+        "Joule",
+        "Newton",
+        "Watt",
+        "Volt"
+      ],
+      "answer": 0,
+      "explanation": "A watt is one joule per second."
+    },
+    {
+      "id": "sci-035",
+      "prompt": "What is the SI unit of electrical resistance?",
+      "options": [
+        "Ohm",
+        "Ampere",
+        "Volt",
+        "Coulomb"
+      ],
+      "answer": 0,
+      "explanation": "Ohm's law is V = IR."
+    },
+    {
+      "id": "sci-036",
+      "prompt": "Which of Newton's laws says every action has an equal and opposite reaction?",
+      "options": [
+        "Third",
+        "First",
+        "Second",
+        "Fourth"
+      ],
+      "answer": 0,
+      "explanation": "Forces come in pairs."
+    },
+    {
+      "id": "sci-037",
+      "prompt": "What is the tendency of an object to resist changes in motion?",
+      "options": [
+        "Inertia",
+        "Momentum",
+        "Friction",
+        "Impulse"
+      ],
+      "answer": 0,
+      "explanation": "More mass means more inertia."
+    },
+    {
+      "id": "sci-038",
+      "prompt": "How is momentum calculated?",
+      "options": [
+        "Mass times velocity",
+        "Mass times acceleration",
+        "Force times distance",
+        "Half mass times speed squared"
+      ],
+      "answer": 0,
+      "explanation": "It is conserved in collisions."
+    },
+    {
+      "id": "sci-039",
+      "prompt": "What is absolute zero in degrees Celsius?",
+      "options": [
+        "−273.15",
+        "−100",
+        "−373.15",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "It is 0 kelvin."
+    },
+    {
+      "id": "sci-040",
+      "prompt": "Which type of electromagnetic wave has the shortest wavelength?",
+      "options": [
+        "Gamma rays",
+        "X-rays",
+        "Ultraviolet",
+        "Radio waves"
+      ],
+      "answer": 0,
+      "explanation": "They also carry the most energy."
+    },
+    {
+      "id": "sci-041",
+      "prompt": "Sound cannot travel through which of these?",
+      "options": [
+        "A vacuum",
+        "Water",
+        "Steel",
+        "Air"
+      ],
+      "answer": 0,
+      "explanation": "It needs a medium."
+    },
+    {
+      "id": "sci-042",
+      "prompt": "What is the bending of light as it passes between materials called?",
+      "options": [
+        "Refraction",
+        "Reflection",
+        "Diffraction",
+        "Dispersion"
+      ],
+      "answer": 0,
+      "explanation": "It makes a straw look bent in water."
+    },
+    {
+      "id": "sci-043",
+      "prompt": "What force keeps planets in orbit around the Sun?",
+      "options": [
+        "Gravity",
+        "Magnetism",
+        "Friction",
+        "The strong force"
+      ],
+      "answer": 0,
+      "explanation": "It depends on mass and distance."
+    },
+    {
+      "id": "sci-044",
+      "prompt": "Splitting a heavy nucleus to release energy is called what?",
+      "options": [
+        "Fission",
+        "Fusion",
+        "Ionisation",
+        "Decay chain"
+      ],
+      "answer": 0,
+      "explanation": "Nuclear power stations use it."
+    },
+    {
+      "id": "sci-045",
+      "prompt": "What process powers the Sun?",
+      "options": [
+        "Nuclear fusion",
+        "Nuclear fission",
+        "Combustion",
+        "Radioactive decay"
+      ],
+      "answer": 0,
+      "explanation": "Hydrogen nuclei form helium."
+    },
+    {
+      "id": "sci-046",
+      "prompt": "Which particle is the quantum of light?",
+      "options": [
+        "Photon",
+        "Phonon",
+        "Electron",
+        "Gluon"
+      ],
+      "answer": 0,
+      "explanation": "It has no rest mass."
+    },
+    {
+      "id": "sci-047",
+      "prompt": "What is half-life?",
+      "options": [
+        "Time for half the radioactive nuclei to decay",
+        "Half the age of a sample",
+        "Time for an atom to halve in size",
+        "Time to lose half its charge"
+      ],
+      "answer": 0,
+      "explanation": "It is fixed for each isotope."
+    },
+    {
+      "id": "sci-048",
+      "prompt": "What does the second law of thermodynamics say about an isolated system's entropy?",
+      "options": [
+        "It does not decrease",
+        "It always falls",
+        "It is always zero",
+        "It is conserved exactly"
+      ],
+      "answer": 0,
+      "explanation": "Disorder tends to increase."
+    },
+    {
+      "id": "sci-049",
+      "prompt": "In a vacuum, a feather and a hammer fall at the same rate.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Apollo 15 demonstrated it on the Moon."
+    },
+    {
+      "id": "sci-050",
+      "prompt": "Mass and weight are the same thing.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Weight is the force of gravity on a mass."
+    },
+    {
+      "id": "sci-051",
+      "prompt": "Like electric charges attract each other.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Like charges repel."
+    },
+    {
+      "id": "sci-052",
+      "prompt": "Sound travels faster in water than in air.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "It is roughly four times faster."
+    },
+    {
+      "id": "sci-053",
+      "prompt": "A light year is a measure of time.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "It is the distance light travels in a year."
+    },
+    {
+      "id": "sci-054",
+      "prompt": "Which planet is the largest in our solar system?",
+      "options": [
+        "Jupiter",
+        "Saturn",
+        "Neptune",
+        "Uranus"
+      ],
+      "answer": 0,
+      "explanation": "It is more than twice the mass of the others combined."
+    },
+    {
+      "id": "sci-055",
+      "prompt": "Which planet is the hottest?",
+      "options": [
+        "Venus",
+        "Mercury",
+        "Mars",
+        "Jupiter"
+      ],
+      "answer": 0,
+      "explanation": "Its thick atmosphere traps heat."
+    },
+    {
+      "id": "sci-056",
+      "prompt": "Which planet is famous for its prominent rings?",
+      "options": [
+        "Saturn",
+        "Jupiter",
+        "Uranus",
+        "Neptune"
+      ],
+      "answer": 0,
+      "explanation": "Others have faint rings too."
+    },
+    {
+      "id": "sci-057",
+      "prompt": "Which planet spins on its side?",
+      "options": [
+        "Uranus",
+        "Neptune",
+        "Saturn",
+        "Mars"
+      ],
+      "answer": 0,
+      "explanation": "Its tilt is about 98 degrees."
+    },
+    {
+      "id": "sci-058",
+      "prompt": "What is the name of our galaxy?",
+      "options": [
+        "Milky Way",
+        "Andromeda",
+        "Triangulum",
+        "Whirlpool"
+      ],
+      "answer": 0,
+      "explanation": "Andromeda is a large neighbour."
+    },
+    {
+      "id": "sci-059",
+      "prompt": "What is the largest moon of Saturn?",
+      "options": [
+        "Titan",
+        "Europa",
+        "Ganymede",
+        "Triton"
+      ],
+      "answer": 0,
+      "explanation": "It has a thick atmosphere."
+    },
+    {
+      "id": "sci-060",
+      "prompt": "Roughly how long does sunlight take to reach Earth?",
+      "options": [
+        "8 minutes",
+        "8 seconds",
+        "1 hour",
+        "1 day"
+      ],
+      "answer": 0,
+      "explanation": "About 8 minutes 20 seconds."
+    },
+    {
+      "id": "sci-061",
+      "prompt": "In which year did humans first land on the Moon?",
+      "options": [
+        "1969",
+        "1961",
+        "1965",
+        "1972"
+      ],
+      "answer": 0,
+      "explanation": "Apollo 11."
+    },
+    {
+      "id": "sci-062",
+      "prompt": "What is the region of rocky bodies between Mars and Jupiter?",
+      "options": [
+        "Asteroid belt",
+        "Kuiper belt",
+        "Oort cloud",
+        "Van Allen belt"
+      ],
+      "answer": 0,
+      "explanation": "Ceres is its largest object."
+    },
+    {
+      "id": "sci-063",
+      "prompt": "What is left after a very massive star collapses so that light cannot escape?",
+      "options": [
+        "Black hole",
+        "White dwarf",
+        "Red giant",
+        "Nebula"
+      ],
+      "answer": 0,
+      "explanation": "Its boundary is the event horizon."
+    },
+    {
+      "id": "sci-064",
+      "prompt": "Which space telescope, launched in 2021, observes mainly in infrared?",
+      "options": [
+        "James Webb",
+        "Hubble",
+        "Kepler",
+        "Chandra"
+      ],
+      "answer": 0,
+      "explanation": "It orbits near the L2 point."
+    },
+    {
+      "id": "sci-065",
+      "prompt": "What was the first artificial satellite?",
+      "options": [
+        "Sputnik 1",
+        "Explorer 1",
+        "Vostok 1",
+        "Telstar"
+      ],
+      "answer": 0,
+      "explanation": "The Soviet Union launched it in 1957."
+    },
+    {
+      "id": "sci-066",
+      "prompt": "How long does Earth take to orbit the Sun, to the nearest quarter day?",
+      "options": [
+        "365.25 days",
+        "365 days",
+        "364.5 days",
+        "366 days"
+      ],
+      "answer": 0,
+      "explanation": "Hence leap years."
+    },
+    {
+      "id": "sci-067",
+      "prompt": "What mainly causes tides on Earth?",
+      "options": [
+        "The Moon's gravity",
+        "The wind",
+        "Earth's magnetic field",
+        "Ocean currents"
+      ],
+      "answer": 0,
+      "explanation": "The Sun contributes too."
+    },
+    {
+      "id": "sci-068",
+      "prompt": "Pluto is classed as a dwarf planet.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "It was reclassified in 2006."
+    },
+    {
+      "id": "sci-069",
+      "prompt": "Seasons are caused mainly by Earth's distance from the Sun.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "They are caused by the tilt of Earth's axis."
+    },
+    {
+      "id": "sci-070",
+      "prompt": "The Sun is a star.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "It is a yellow dwarf."
+    },
+    {
+      "id": "sci-071",
+      "prompt": "A day on Venus is longer than its year.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Venus rotates very slowly."
+    },
+    {
+      "id": "sci-072",
+      "prompt": "What is a testable explanation proposed before an experiment?",
+      "options": [
+        "Hypothesis",
+        "Theory",
+        "Law",
+        "Conclusion"
+      ],
+      "answer": 0,
+      "explanation": "A theory is a well-supported explanation."
+    },
+    {
+      "id": "sci-073",
+      "prompt": "What is the variable that the experimenter deliberately changes?",
+      "options": [
+        "Independent variable",
+        "Dependent variable",
+        "Control variable",
+        "Confounding variable"
+      ],
+      "answer": 0,
+      "explanation": "The dependent variable is measured."
+    },
+    {
+      "id": "sci-074",
+      "prompt": "What is a group that receives no treatment, used for comparison?",
+      "options": [
+        "Control group",
+        "Test group",
+        "Sample frame",
+        "Treatment arm"
+      ],
+      "answer": 0,
+      "explanation": "It helps isolate the effect."
+    },
+    {
+      "id": "sci-075",
+      "prompt": "In a double-blind trial, who does not know who gets the treatment?",
+      "options": [
+        "Participants and researchers",
+        "Only participants",
+        "Only researchers",
+        "Only the sponsor"
+      ],
+      "answer": 0,
+      "explanation": "It reduces bias."
+    },
+    {
+      "id": "sci-076",
+      "prompt": "Which philosopher argued that scientific claims must be falsifiable?",
+      "options": [
+        "Karl Popper",
+        "Thomas Kuhn",
+        "Francis Bacon",
+        "David Hume"
+      ],
+      "answer": 0,
+      "explanation": "Kuhn wrote about paradigm shifts."
+    },
+    {
+      "id": "sci-077",
+      "prompt": "What is it called when experts check research before publication?",
+      "options": [
+        "Peer review",
+        "Replication",
+        "Meta-analysis",
+        "Audit"
+      ],
+      "answer": 0,
+      "explanation": "It does not guarantee correctness."
+    },
+    {
+      "id": "sci-078",
+      "prompt": "What is repeating a study to see if results hold?",
+      "options": [
+        "Replication",
+        "Extrapolation",
+        "Calibration",
+        "Randomisation"
+      ],
+      "answer": 0,
+      "explanation": "It builds confidence."
+    },
+    {
+      "id": "sci-079",
+      "prompt": "What is a study that combines results from many studies?",
+      "options": [
+        "Meta-analysis",
+        "Case study",
+        "Pilot study",
+        "Survey"
+      ],
+      "answer": 0,
+      "explanation": "It can improve precision."
+    },
+    {
+      "id": "sci-080",
+      "prompt": "What is the effect of improvement from believing you were treated?",
+      "options": [
+        "Placebo effect",
+        "Halo effect",
+        "Hawthorne effect",
+        "Nocebo effect"
+      ],
+      "answer": 0,
+      "explanation": "Nocebo is the harmful counterpart."
+    },
+    {
+      "id": "sci-081",
+      "prompt": "Correlation proves causation.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "A third factor or chance may explain it."
+    },
+    {
+      "id": "sci-082",
+      "prompt": "A scientific theory is just an unproven guess.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "It is a well-tested explanation backed by evidence."
+    },
+    {
+      "id": "sci-083",
+      "prompt": "A larger sample generally reduces random error.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "It does not remove bias."
+    },
+    {
+      "id": "sci-084",
+      "prompt": "What is the hardest natural mineral on the Mohs scale?",
+      "options": [
+        "Diamond",
+        "Quartz",
+        "Topaz",
+        "Corundum"
+      ],
+      "answer": 0,
+      "explanation": "It scores 10."
+    },
+    {
+      "id": "sci-085",
+      "prompt": "Which layer of Earth lies between the crust and the core?",
+      "options": [
+        "Mantle",
+        "Lithosphere",
+        "Stratosphere",
+        "Magma chamber"
+      ],
+      "answer": 0,
+      "explanation": "It makes up most of Earth's volume."
+    },
+    {
+      "id": "sci-086",
+      "prompt": "What type of rock forms from cooled magma or lava?",
+      "options": [
+        "Igneous",
+        "Sedimentary",
+        "Metamorphic",
+        "Fossil"
+      ],
+      "answer": 0,
+      "explanation": "Granite and basalt are examples."
+    },
+    {
+      "id": "sci-087",
+      "prompt": "Which gas in the stratosphere absorbs much ultraviolet light?",
+      "options": [
+        "Ozone",
+        "Methane",
+        "Helium",
+        "Argon"
+      ],
+      "answer": 0,
+      "explanation": "It is a form of oxygen."
+    },
+    {
+      "id": "sci-088",
+      "prompt": "What is the scientific study of living things?",
+      "options": [
+        "Biology",
+        "Geology",
+        "Palaeontology",
+        "Astronomy"
+      ],
+      "answer": 0,
+      "explanation": "Ecology is one branch."
+    },
+    {
+      "id": "sci-089",
+      "prompt": "What is the basic unit of heredity?",
+      "options": [
+        "Gene",
+        "Cell",
+        "Protein",
+        "Chromosome"
+      ],
+      "answer": 0,
+      "explanation": "Genes are segments of DNA."
+    },
+    {
+      "id": "sci-090",
+      "prompt": "Which process produces two identical daughter cells?",
+      "options": [
+        "Mitosis",
+        "Meiosis",
+        "Fertilisation",
+        "Osmosis"
+      ],
+      "answer": 0,
+      "explanation": "Meiosis produces sex cells."
+    },
+    {
+      "id": "sci-091",
+      "prompt": "Movement of water across a partly permeable membrane is called what?",
+      "options": [
+        "Osmosis",
+        "Diffusion of solute",
+        "Active transport",
+        "Filtration"
+      ],
+      "answer": 0,
+      "explanation": "Water moves towards the higher solute concentration."
+    },
+    {
+      "id": "sci-092",
+      "prompt": "What shape is the DNA molecule?",
+      "options": [
+        "Double helix",
+        "Single ring",
+        "Triple strand",
+        "Flat sheet"
+      ],
+      "answer": 0,
+      "explanation": "Watson, Crick and Franklin's work revealed it."
+    },
+    {
+      "id": "sci-093",
+      "prompt": "Antibiotics work against viruses.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "They act on bacteria."
+    },
+    {
+      "id": "sci-094",
+      "prompt": "Earth's inner core is solid.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Immense pressure keeps it solid."
+    },
+    {
+      "id": "sci-095",
+      "prompt": "What is the most abundant element in the universe?",
+      "options": [
+        "Hydrogen",
+        "Helium",
+        "Oxygen",
+        "Carbon"
+      ],
+      "answer": 0,
+      "explanation": "Helium is second."
+    },
+    {
+      "id": "sci-096",
+      "prompt": "Which scientist is associated with the laws of planetary motion?",
+      "options": [
+        "Johannes Kepler",
+        "Galileo Galilei",
+        "Isaac Newton",
+        "Tycho Brahe"
+      ],
+      "answer": 0,
+      "explanation": "He used Brahe's observations."
+    },
+    {
+      "id": "sci-097",
+      "prompt": "What is the unit of frequency?",
+      "options": [
+        "Hertz",
+        "Decibel",
+        "Watt",
+        "Pascal"
+      ],
+      "answer": 0,
+      "explanation": "One cycle per second."
+    },
+    {
+      "id": "sci-098",
+      "prompt": "Which gas do humans exhale in greater amounts than they inhale?",
+      "options": [
+        "Carbon dioxide",
+        "Oxygen",
+        "Nitrogen",
+        "Argon"
+      ],
+      "answer": 0,
+      "explanation": "It is produced by respiration."
+    },
+    {
+      "id": "sci-099",
+      "prompt": "What is the chemical formula for ozone?",
+      "options": [
+        "O3",
+        "O2",
+        "CO3",
+        "OH"
+      ],
+      "answer": 0,
+      "explanation": "Three oxygen atoms."
     }
   ]
 }

@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { cleanup, render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { afterEach, describe, expect, test } from 'vitest'
+import { afterEach, describe, expect, test, vi } from 'vitest'
 import App from './App'
 
 afterEach(cleanup)
@@ -44,7 +44,7 @@ describe('quiz app', () => {
   test('marks a wrong answer, shows the right one and blocks a second try', async () => {
     const user = await start()
     await user.click(screen.getByRole('button', { name: 'wrong' }))
-    expect(screen.getByText('Not quite.')).toBeTruthy()
+    expect(screen.getByText(/Not quite/)).toBeTruthy()
     expect(screen.getByRole<HTMLButtonElement>('button', { name: '✓ right' }).disabled).toBe(true)
     expect(screen.getByRole('button', { name: '✕ wrong' })).toBeTruthy()
   })
@@ -66,5 +66,20 @@ describe('quiz app', () => {
     const user = await start()
     await user.click(screen.getByRole('button', { name: 'Close quiz' }))
     expect(screen.getByRole('button', { name: 'Start' })).toBeTruthy()
+  })
+})
+
+describe('stats', () => {
+  test('counts a wrong answer in the pile, starts a streak and saves both', async () => {
+    const user = userEvent.setup()
+    const save = vi.fn()
+    render(<App genres={genres} onAnswer={save} />)
+    await user.click(screen.getByRole('button', { name: 'Start' }))
+    await user.click(screen.getByRole('button', { name: 'wrong' }))
+    await user.click(screen.getByRole('button', { name: 'Close quiz' }))
+    expect(screen.getByText('1 question in your wrong pile')).toBeTruthy()
+    expect(screen.getByText(/1 day streak/)).toBeTruthy()
+    expect(save.mock.calls[0][0]).toMatchObject({ wrong: true })
+    expect(save.mock.calls[0][1]).toMatchObject({ count: 1 })
   })
 })

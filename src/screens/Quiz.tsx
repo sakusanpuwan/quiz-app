@@ -1,16 +1,24 @@
 import { useState } from 'react'
 import { pickNext, shuffleOptions } from '../lib/picker'
+import type { Progress } from '../lib/progress'
 import type { QuestionFile } from '../lib/schema'
 import QuestionImage, { type GetImage } from './QuestionImage'
 import styles from './screens.module.css'
 
-type Props = { genres: QuestionFile[]; getImage: GetImage; onClose: () => void }
+type Props = {
+  genres: QuestionFile[]
+  progress: ReadonlyMap<string, Progress>
+  getImage: GetImage
+  onAnswer: (id: string, correct: boolean) => void
+  onClose: () => void
+}
 
-export default function Quiz({ genres, getImage, onClose }: Props) {
+export default function Quiz({ genres, progress, getImage, onAnswer, onClose }: Props) {
   const pool = genres.flatMap((g) => g.questions)
-  const next = (previousId?: string) => shuffleOptions(pickNext(pool, previousId))
+  const next = (recent: string[]) => shuffleOptions(pickNext(pool, progress, recent))
 
-  const [question, setQuestion] = useState(() => next())
+  const [question, setQuestion] = useState(() => next([]))
+  const [recent, setRecent] = useState<string[]>([])
   const [chosen, setChosen] = useState<number | null>(null)
 
   const answered = chosen !== null
@@ -37,7 +45,10 @@ export default function Quiz({ genres, getImage, onClose }: Props) {
             key={option}
             className={`${styles.answer} ${state ? styles[state] : ''}`}
             disabled={answered}
-            onClick={() => setChosen(i)}
+            onClick={() => {
+              setChosen(i)
+              onAnswer(question.id, i === question.answer)
+            }}
           >
             {mark + option}
           </button>
@@ -47,13 +58,15 @@ export default function Quiz({ genres, getImage, onClose }: Props) {
       {answered && (
         <>
           <section className={styles.card} aria-live="polite">
-            <strong className={correct ? styles.good : styles.bad}>{correct ? 'Correct!' : 'Not quite.'}</strong>
+            <strong className={correct ? styles.good : styles.bad}>{correct ? 'Correct!' : 'Not quite. This one will come back soon.'}</strong>
             {question.explanation && <p className={styles.muted}>{question.explanation}</p>}
           </section>
           <button
             className={styles.primary}
             onClick={() => {
-              setQuestion(next(question.id))
+              const shown = [...recent, question.id].slice(-10)
+              setRecent(shown)
+              setQuestion(next(shown))
               setChosen(null)
             }}
           >

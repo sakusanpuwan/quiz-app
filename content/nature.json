@@ -1,0 +1,777 @@
+{
+  "genre": "Nature",
+  "questions": [
+    {
+      "id": "nat-001",
+      "prompt": "What is the largest animal known to live today?",
+      "options": [
+        "Blue whale",
+        "African elephant",
+        "Whale shark",
+        "Giraffe"
+      ],
+      "answer": 0,
+      "explanation": "It can exceed 25 metres."
+    },
+    {
+      "id": "nat-002",
+      "prompt": "What is the largest living land animal?",
+      "options": [
+        "African bush elephant",
+        "Hippopotamus",
+        "White rhinoceros",
+        "Giraffe"
+      ],
+      "answer": 0,
+      "explanation": "Males can weigh over 6 tonnes."
+    },
+    {
+      "id": "nat-003",
+      "prompt": "Which is the fastest land animal over short distances?",
+      "options": [
+        "Cheetah",
+        "Lion",
+        "Pronghorn",
+        "Greyhound"
+      ],
+      "answer": 0,
+      "explanation": "It can exceed 90 km/h."
+    },
+    {
+      "id": "nat-004",
+      "prompt": "Which mammals lay eggs?",
+      "options": [
+        "Monotremes",
+        "Marsupials",
+        "Primates",
+        "Rodents"
+      ],
+      "answer": 0,
+      "explanation": "The platypus and echidnas."
+    },
+    {
+      "id": "nat-005",
+      "prompt": "What is a baby kangaroo called?",
+      "options": [
+        "Joey",
+        "Kit",
+        "Cub",
+        "Calf"
+      ],
+      "answer": 0,
+      "explanation": "It develops in the pouch."
+    },
+    {
+      "id": "nat-006",
+      "prompt": "How many legs does a spider have?",
+      "options": [
+        "8",
+        "6",
+        "10",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "Insects have six."
+    },
+    {
+      "id": "nat-007",
+      "prompt": "What is a group of lions called?",
+      "options": [
+        "Pride",
+        "Pack",
+        "Herd",
+        "Troop"
+      ],
+      "answer": 0,
+      "explanation": "Wolves form packs."
+    },
+    {
+      "id": "nat-008",
+      "prompt": "What is a group of crows often called?",
+      "options": [
+        "Murder",
+        "Parliament",
+        "Flock of ravens",
+        "Gaggle"
+      ],
+      "answer": 0,
+      "explanation": "A parliament is for owls."
+    },
+    {
+      "id": "nat-009",
+      "prompt": "Which animal is the only mammal capable of true powered flight?",
+      "options": [
+        "Bat",
+        "Flying squirrel",
+        "Colugo",
+        "Sugar glider"
+      ],
+      "answer": 0,
+      "explanation": "The others glide."
+    },
+    {
+      "id": "nat-010",
+      "prompt": "What class of animals do frogs belong to?",
+      "options": [
+        "Amphibians",
+        "Reptiles",
+        "Fish",
+        "Mammals"
+      ],
+      "answer": 0,
+      "explanation": "They typically begin life in water."
+    },
+    {
+      "id": "nat-011",
+      "prompt": "Which bird lays the largest egg?",
+      "options": [
+        "Ostrich",
+        "Emu",
+        "Albatross",
+        "Emperor penguin"
+      ],
+      "answer": 0,
+      "explanation": "It can weigh well over a kilogram."
+    },
+    {
+      "id": "nat-012",
+      "prompt": "How many hearts does an octopus have?",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "Two serve the gills."
+    },
+    {
+      "id": "nat-013",
+      "prompt": "What do you call an animal that eats both plants and meat?",
+      "options": [
+        "Omnivore",
+        "Herbivore",
+        "Carnivore",
+        "Detritivore"
+      ],
+      "answer": 0,
+      "explanation": "Bears are a common example."
+    },
+    {
+      "id": "nat-014",
+      "prompt": "Which animal is a marsupial?",
+      "options": [
+        "Koala",
+        "Sloth",
+        "Panda",
+        "Lemur"
+      ],
+      "answer": 0,
+      "explanation": "It carries young in a pouch."
+    },
+    {
+      "id": "nat-015",
+      "prompt": "What is the process of a caterpillar turning into a butterfly?",
+      "options": [
+        "Metamorphosis",
+        "Moulting",
+        "Hibernation",
+        "Mitosis"
+      ],
+      "answer": 0,
+      "explanation": "It happens inside a chrysalis."
+    },
+    {
+      "id": "nat-016",
+      "prompt": "Which is the largest species of big cat?",
+      "options": [
+        "Tiger",
+        "Lion",
+        "Jaguar",
+        "Leopard"
+      ],
+      "answer": 0,
+      "explanation": "Siberian and Bengal tigers are the largest."
+    },
+    {
+      "id": "nat-017",
+      "prompt": "Where do polar bears naturally live?",
+      "options": [
+        "The Arctic",
+        "The Antarctic",
+        "Both poles",
+        "The Sahara"
+      ],
+      "answer": 0,
+      "explanation": "There are none in Antarctica."
+    },
+    {
+      "id": "nat-018",
+      "prompt": "What do pandas mainly eat?",
+      "options": [
+        "Bamboo",
+        "Fish",
+        "Eucalyptus",
+        "Insects"
+      ],
+      "answer": 0,
+      "explanation": "Koalas eat eucalyptus."
+    },
+    {
+      "id": "nat-019",
+      "prompt": "Which animal uses echolocation in the ocean?",
+      "options": [
+        "Dolphin",
+        "Shark",
+        "Sea turtle",
+        "Octopus"
+      ],
+      "answer": 0,
+      "explanation": "Clicks bounce off objects."
+    },
+    {
+      "id": "nat-020",
+      "prompt": "What is the skeleton of a shark made of?",
+      "options": [
+        "Cartilage",
+        "Bone",
+        "Chitin",
+        "Keratin"
+      ],
+      "answer": 0,
+      "explanation": "It is lighter than bone."
+    },
+    {
+      "id": "nat-021",
+      "prompt": "Which insect makes honey?",
+      "options": [
+        "Honey bee",
+        "Wasp",
+        "Termite",
+        "Ant"
+      ],
+      "answer": 0,
+      "explanation": "They make it from nectar."
+    },
+    {
+      "id": "nat-022",
+      "prompt": "What is an animal active mainly at night called?",
+      "options": [
+        "Nocturnal",
+        "Diurnal",
+        "Crepuscular",
+        "Migratory"
+      ],
+      "answer": 0,
+      "explanation": "Crepuscular means active at twilight."
+    },
+    {
+      "id": "nat-023",
+      "prompt": "Which of these is a reptile?",
+      "options": [
+        "Tortoise",
+        "Salamander",
+        "Newt",
+        "Toad"
+      ],
+      "answer": 0,
+      "explanation": "The others are amphibians."
+    },
+    {
+      "id": "nat-024",
+      "prompt": "What is the largest living bird by weight?",
+      "options": [
+        "Ostrich",
+        "Condor",
+        "Cassowary",
+        "Emu"
+      ],
+      "answer": 0,
+      "explanation": "It cannot fly."
+    },
+    {
+      "id": "nat-025",
+      "prompt": "What is the term for seasonal long-distance movement of animals?",
+      "options": [
+        "Migration",
+        "Hibernation",
+        "Aestivation",
+        "Dispersal"
+      ],
+      "answer": 0,
+      "explanation": "Arctic terns travel very far."
+    },
+    {
+      "id": "nat-026",
+      "prompt": "A whale is a fish.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Whales are mammals that breathe air."
+    },
+    {
+      "id": "nat-027",
+      "prompt": "A shark is a fish.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Sharks have gills and cartilage skeletons."
+    },
+    {
+      "id": "nat-028",
+      "prompt": "Penguins can fly.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Their wings are adapted for swimming."
+    },
+    {
+      "id": "nat-029",
+      "prompt": "Giraffes have the same number of neck vertebrae as most mammals.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Seven, like humans."
+    },
+    {
+      "id": "nat-030",
+      "prompt": "Bats are blind.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "All bat species can see."
+    },
+    {
+      "id": "nat-031",
+      "prompt": "A tomato frog is a type of amphibian.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "It comes from Madagascar."
+    },
+    {
+      "id": "nat-032",
+      "prompt": "Spiders are insects.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "They are arachnids."
+    },
+    {
+      "id": "nat-033",
+      "prompt": "Male seahorses carry the developing young.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Females place eggs in the male's pouch."
+    },
+    {
+      "id": "nat-034",
+      "prompt": "Crocodiles are more closely related to birds than to lizards.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Both are archosaurs."
+    },
+    {
+      "id": "nat-035",
+      "prompt": "Camels store water in their humps.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "The humps store fat."
+    },
+    {
+      "id": "nat-036",
+      "prompt": "How many bones does a typical adult human have?",
+      "options": [
+        "206",
+        "186",
+        "226",
+        "306"
+      ],
+      "answer": 0,
+      "explanation": "Babies have more, which fuse."
+    },
+    {
+      "id": "nat-037",
+      "prompt": "What is the largest organ of the human body?",
+      "options": [
+        "Skin",
+        "Liver",
+        "Brain",
+        "Lungs"
+      ],
+      "answer": 0,
+      "explanation": "The liver is the largest internal organ."
+    },
+    {
+      "id": "nat-038",
+      "prompt": "What is the longest bone in the body?",
+      "options": [
+        "Femur",
+        "Tibia",
+        "Humerus",
+        "Fibula"
+      ],
+      "answer": 0,
+      "explanation": "It is the thigh bone."
+    },
+    {
+      "id": "nat-039",
+      "prompt": "How many chambers does the human heart have?",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "Two atria and two ventricles."
+    },
+    {
+      "id": "nat-040",
+      "prompt": "Which blood cells carry oxygen?",
+      "options": [
+        "Red blood cells",
+        "White blood cells",
+        "Platelets",
+        "Plasma cells"
+      ],
+      "answer": 0,
+      "explanation": "They use haemoglobin."
+    },
+    {
+      "id": "nat-041",
+      "prompt": "Which blood component helps clotting?",
+      "options": [
+        "Platelets",
+        "Red cells",
+        "Antibodies",
+        "Lymphocytes"
+      ],
+      "answer": 0,
+      "explanation": "They gather at wounds."
+    },
+    {
+      "id": "nat-042",
+      "prompt": "In which organ does gas exchange happen in tiny sacs called alveoli?",
+      "options": [
+        "Lungs",
+        "Kidneys",
+        "Liver",
+        "Heart"
+      ],
+      "answer": 0,
+      "explanation": "Oxygen enters the blood there."
+    },
+    {
+      "id": "nat-043",
+      "prompt": "Which organ filters blood to produce urine?",
+      "options": [
+        "Kidneys",
+        "Liver",
+        "Spleen",
+        "Bladder"
+      ],
+      "answer": 0,
+      "explanation": "The bladder stores it."
+    },
+    {
+      "id": "nat-044",
+      "prompt": "Which part of the brain mainly controls balance and coordination?",
+      "options": [
+        "Cerebellum",
+        "Cerebrum",
+        "Brainstem",
+        "Hypothalamus"
+      ],
+      "answer": 0,
+      "explanation": "It sits at the back."
+    },
+    {
+      "id": "nat-045",
+      "prompt": "Where does most nutrient absorption happen?",
+      "options": [
+        "Small intestine",
+        "Stomach",
+        "Large intestine",
+        "Oesophagus"
+      ],
+      "answer": 0,
+      "explanation": "Villi increase its surface area."
+    },
+    {
+      "id": "nat-046",
+      "prompt": "Which blood vessels carry blood away from the heart?",
+      "options": [
+        "Arteries",
+        "Veins",
+        "Venules",
+        "Lymph vessels"
+      ],
+      "answer": 0,
+      "explanation": "Veins return it."
+    },
+    {
+      "id": "nat-047",
+      "prompt": "What is the smallest bone in the human body?",
+      "options": [
+        "Stapes",
+        "Malleus",
+        "Incus",
+        "Patella"
+      ],
+      "answer": 0,
+      "explanation": "It is in the middle ear."
+    },
+    {
+      "id": "nat-048",
+      "prompt": "Which vitamin can the skin make using sunlight?",
+      "options": [
+        "Vitamin D",
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin K"
+      ],
+      "answer": 0,
+      "explanation": "It helps absorb calcium."
+    },
+    {
+      "id": "nat-049",
+      "prompt": "A shortage of which vitamin causes scurvy?",
+      "options": [
+        "Vitamin C",
+        "Vitamin B12",
+        "Vitamin D",
+        "Vitamin E"
+      ],
+      "answer": 0,
+      "explanation": "Citrus fruit prevents it."
+    },
+    {
+      "id": "nat-050",
+      "prompt": "What connects muscle to bone?",
+      "options": [
+        "Tendon",
+        "Ligament",
+        "Cartilage",
+        "Fascia"
+      ],
+      "answer": 0,
+      "explanation": "Ligaments connect bone to bone."
+    },
+    {
+      "id": "nat-051",
+      "prompt": "Which part of the eye contains light-sensing cells?",
+      "options": [
+        "Retina",
+        "Cornea",
+        "Iris",
+        "Lens"
+      ],
+      "answer": 0,
+      "explanation": "Rods and cones sit there."
+    },
+    {
+      "id": "nat-052",
+      "prompt": "Which organ produces bile?",
+      "options": [
+        "Liver",
+        "Gall bladder",
+        "Pancreas",
+        "Stomach"
+      ],
+      "answer": 0,
+      "explanation": "The gall bladder stores it."
+    },
+    {
+      "id": "nat-053",
+      "prompt": "What is the kneecap's anatomical name?",
+      "options": [
+        "Patella",
+        "Scapula",
+        "Clavicle",
+        "Sternum"
+      ],
+      "answer": 0,
+      "explanation": "It protects the knee joint."
+    },
+    {
+      "id": "nat-054",
+      "prompt": "What is the anatomical name for the collarbone?",
+      "options": [
+        "Clavicle",
+        "Scapula",
+        "Radius",
+        "Ulna"
+      ],
+      "answer": 0,
+      "explanation": "The scapula is the shoulder blade."
+    },
+    {
+      "id": "nat-055",
+      "prompt": "Which gland in the neck controls metabolic rate?",
+      "options": [
+        "Thyroid",
+        "Adrenal",
+        "Pituitary",
+        "Thymus"
+      ],
+      "answer": 0,
+      "explanation": "It needs iodine."
+    },
+    {
+      "id": "nat-056",
+      "prompt": "What is the main muscle used in breathing?",
+      "options": [
+        "Diaphragm",
+        "Biceps",
+        "Pectoralis",
+        "Trapezius"
+      ],
+      "answer": 0,
+      "explanation": "It flattens as you inhale."
+    },
+    {
+      "id": "nat-057",
+      "prompt": "The human body is mostly water.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Roughly half to two thirds of adult body mass."
+    },
+    {
+      "id": "nat-058",
+      "prompt": "Veins always carry deoxygenated blood.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "The pulmonary veins carry oxygenated blood."
+    },
+    {
+      "id": "nat-059",
+      "prompt": "Nerve cells are called neurons.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "They pass electrical and chemical signals."
+    },
+    {
+      "id": "nat-060",
+      "prompt": "Humans use only ten percent of their brains.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Imaging shows activity across the whole brain."
+    },
+    {
+      "id": "nat-061",
+      "prompt": "The appendix is attached to the large intestine.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "It hangs from the caecum."
+    },
+    {
+      "id": "nat-062",
+      "prompt": "Fingernails are made of bone.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "They are made of keratin."
+    },
+    {
+      "id": "nat-063",
+      "prompt": "Which animal is known for changing colour using cells called chromatophores?",
+      "options": [
+        "Octopus",
+        "Starfish",
+        "Gecko",
+        "Seal"
+      ],
+      "answer": 0,
+      "explanation": "Chameleons use a different mechanism too."
+    },
+    {
+      "id": "nat-064",
+      "prompt": "What is the collective term for animals without backbones?",
+      "options": [
+        "Invertebrates",
+        "Vertebrates",
+        "Mammals",
+        "Chordates"
+      ],
+      "answer": 0,
+      "explanation": "They make up most animal species."
+    },
+    {
+      "id": "nat-065",
+      "prompt": "Which part of the digestive system holds food in strong acid?",
+      "options": [
+        "Stomach",
+        "Liver",
+        "Pancreas",
+        "Small intestine"
+      ],
+      "answer": 0,
+      "explanation": "The acid is hydrochloric acid."
+    },
+    {
+      "id": "nat-066",
+      "prompt": "What type of joint is the shoulder?",
+      "options": [
+        "Ball and socket",
+        "Hinge",
+        "Pivot",
+        "Saddle"
+      ],
+      "answer": 0,
+      "explanation": "The elbow is mainly a hinge."
+    },
+    {
+      "id": "nat-067",
+      "prompt": "How many teeth does a full adult set usually include, counting wisdom teeth?",
+      "options": [
+        "32",
+        "28",
+        "30",
+        "36"
+      ],
+      "answer": 0,
+      "explanation": "Children have 20 baby teeth."
+    }
+  ]
+}

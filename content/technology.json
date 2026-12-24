@@ -1,0 +1,889 @@
+{
+  "genre": "Technology",
+  "questions": [
+    {
+      "id": "tech-001",
+      "prompt": "What does CPU stand for?",
+      "options": [
+        "Central Processing Unit",
+        "Computer Power Unit",
+        "Core Program Utility",
+        "Central Peripheral Unit"
+      ],
+      "answer": 0,
+      "explanation": "It executes instructions."
+    },
+    {
+      "id": "tech-002",
+      "prompt": "What number base does binary use?",
+      "options": [
+        "2",
+        "8",
+        "10",
+        "16"
+      ],
+      "answer": 0,
+      "explanation": "Only 0 and 1."
+    },
+    {
+      "id": "tech-003",
+      "prompt": "How many bits are in a byte?",
+      "options": [
+        "8",
+        "4",
+        "16",
+        "32"
+      ],
+      "answer": 0,
+      "explanation": "A nibble is 4 bits."
+    },
+    {
+      "id": "tech-004",
+      "prompt": "What is the decimal value of binary 1010?",
+      "options": [
+        "10",
+        "8",
+        "12",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "8 + 2."
+    },
+    {
+      "id": "tech-005",
+      "prompt": "What is the decimal value of hexadecimal FF?",
+      "options": [
+        "255",
+        "256",
+        "128",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "15 × 16 + 15."
+    },
+    {
+      "id": "tech-006",
+      "prompt": "Which memory loses its contents when power is off?",
+      "options": [
+        "RAM",
+        "SSD",
+        "ROM",
+        "Hard disk"
+      ],
+      "answer": 0,
+      "explanation": "It is called volatile memory."
+    },
+    {
+      "id": "tech-007",
+      "prompt": "Which data structure works last in, first out?",
+      "options": [
+        "Stack",
+        "Queue",
+        "Heap",
+        "Linked list"
+      ],
+      "answer": 0,
+      "explanation": "Like a pile of plates."
+    },
+    {
+      "id": "tech-008",
+      "prompt": "Which data structure works first in, first out?",
+      "options": [
+        "Queue",
+        "Stack",
+        "Tree",
+        "Hash table"
+      ],
+      "answer": 0,
+      "explanation": "Like a line at a shop."
+    },
+    {
+      "id": "tech-009",
+      "prompt": "What is the time complexity of binary search on a sorted array?",
+      "options": [
+        "O(log n)",
+        "O(n)",
+        "O(1)",
+        "O(n log n)"
+      ],
+      "answer": 0,
+      "explanation": "Each step halves the search."
+    },
+    {
+      "id": "tech-010",
+      "prompt": "What is the average time to look up a key in a hash table?",
+      "options": [
+        "O(1)",
+        "O(n)",
+        "O(log n)",
+        "O(n²)"
+      ],
+      "answer": 0,
+      "explanation": "Collisions can make the worst case O(n)."
+    },
+    {
+      "id": "tech-011",
+      "prompt": "What is the typical average time complexity of merge sort?",
+      "options": [
+        "O(n log n)",
+        "O(n)",
+        "O(n²)",
+        "O(log n)"
+      ],
+      "answer": 0,
+      "explanation": "It also has this worst case."
+    },
+    {
+      "id": "tech-012",
+      "prompt": "What is a function that calls itself using?",
+      "options": [
+        "Recursion",
+        "Iteration",
+        "Inheritance",
+        "Polymorphism"
+      ],
+      "answer": 0,
+      "explanation": "It needs a base case."
+    },
+    {
+      "id": "tech-013",
+      "prompt": "Who is often called the first computer programmer?",
+      "options": [
+        "Ada Lovelace",
+        "Grace Hopper",
+        "Charles Babbage",
+        "Alan Turing"
+      ],
+      "answer": 0,
+      "explanation": "She wrote notes on the Analytical Engine."
+    },
+    {
+      "id": "tech-014",
+      "prompt": "Who proposed an abstract machine that defines what can be computed?",
+      "options": [
+        "Alan Turing",
+        "John von Neumann",
+        "Claude Shannon",
+        "Dennis Ritchie"
+      ],
+      "answer": 0,
+      "explanation": "The Turing machine, 1936."
+    },
+    {
+      "id": "tech-015",
+      "prompt": "Who is known as the father of information theory?",
+      "options": [
+        "Claude Shannon",
+        "Alan Turing",
+        "Norbert Wiener",
+        "Tim Berners-Lee"
+      ],
+      "answer": 0,
+      "explanation": "His key paper appeared in 1948."
+    },
+    {
+      "id": "tech-016",
+      "prompt": "What does an operating system's scheduler decide?",
+      "options": [
+        "Which process runs next",
+        "Where files are printed",
+        "How fast the fan spins",
+        "Which user can log in"
+      ],
+      "answer": 0,
+      "explanation": "It shares CPU time."
+    },
+    {
+      "id": "tech-017",
+      "prompt": "Which protocol translates domain names into IP addresses?",
+      "options": [
+        "DNS",
+        "DHCP",
+        "HTTP",
+        "FTP"
+      ],
+      "answer": 0,
+      "explanation": "Domain Name System."
+    },
+    {
+      "id": "tech-018",
+      "prompt": "How many bits long is an IPv4 address?",
+      "options": [
+        "32",
+        "16",
+        "64",
+        "128"
+      ],
+      "answer": 0,
+      "explanation": "IPv6 uses 128."
+    },
+    {
+      "id": "tech-019",
+      "prompt": "Which protocol guarantees ordered, reliable delivery?",
+      "options": [
+        "TCP",
+        "UDP",
+        "IP",
+        "ICMP"
+      ],
+      "answer": 0,
+      "explanation": "UDP trades reliability for speed."
+    },
+    {
+      "id": "tech-020",
+      "prompt": "What does a compiler do?",
+      "options": [
+        "Translates source code into another form, such as machine code",
+        "Runs tests",
+        "Stores versions",
+        "Manages memory at night"
+      ],
+      "answer": 0,
+      "explanation": "An interpreter executes code more directly."
+    },
+    {
+      "id": "tech-021",
+      "prompt": "Which logic gate outputs true only when both inputs are true?",
+      "options": [
+        "AND",
+        "OR",
+        "XOR",
+        "NOT"
+      ],
+      "answer": 0,
+      "explanation": "XOR is true when they differ."
+    },
+    {
+      "id": "tech-022",
+      "prompt": "What is the small, fast memory close to the processor?",
+      "options": [
+        "Cache",
+        "Swap",
+        "Hard disk",
+        "Flash"
+      ],
+      "answer": 0,
+      "explanation": "It holds recently used data."
+    },
+    {
+      "id": "tech-023",
+      "prompt": "What does SQL mainly work with?",
+      "options": [
+        "Relational databases",
+        "Vector graphics",
+        "Network cables",
+        "Operating system kernels"
+      ],
+      "answer": 0,
+      "explanation": "Structured Query Language."
+    },
+    {
+      "id": "tech-024",
+      "prompt": "What is a situation where two processes wait on each other forever?",
+      "options": [
+        "Deadlock",
+        "Race condition",
+        "Stack overflow",
+        "Memory leak"
+      ],
+      "answer": 0,
+      "explanation": "Neither can continue."
+    },
+    {
+      "id": "tech-025",
+      "prompt": "Who invented the World Wide Web?",
+      "options": [
+        "Tim Berners-Lee",
+        "Vint Cerf",
+        "Bill Gates",
+        "Linus Torvalds"
+      ],
+      "answer": 0,
+      "explanation": "He proposed it at CERN in 1989."
+    },
+    {
+      "id": "tech-026",
+      "prompt": "Who created the Linux kernel?",
+      "options": [
+        "Linus Torvalds",
+        "Richard Stallman",
+        "Ken Thompson",
+        "Steve Wozniak"
+      ],
+      "answer": 0,
+      "explanation": "He released it in 1991."
+    },
+    {
+      "id": "tech-027",
+      "prompt": "The internet and the World Wide Web are the same thing.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "The Web is a service that runs on the internet."
+    },
+    {
+      "id": "tech-028",
+      "prompt": "A kibibyte is 1,024 bytes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "A kilobyte is often taken as 1,000."
+    },
+    {
+      "id": "tech-029",
+      "prompt": "Which tool is most commonly used for distributed version control?",
+      "options": [
+        "Git",
+        "Docker",
+        "Jenkins",
+        "Jira"
+      ],
+      "answer": 0,
+      "explanation": "Linus Torvalds created it."
+    },
+    {
+      "id": "tech-030",
+      "prompt": "In Git, what combines changes from one branch into another?",
+      "options": [
+        "Merge",
+        "Clone",
+        "Stash",
+        "Tag"
+      ],
+      "answer": 0,
+      "explanation": "Rebase is an alternative."
+    },
+    {
+      "id": "tech-031",
+      "prompt": "What is a request to have your changes reviewed and merged commonly called on GitHub?",
+      "options": [
+        "Pull request",
+        "Push request",
+        "Fork request",
+        "Commit note"
+      ],
+      "answer": 0,
+      "explanation": "GitLab calls it a merge request."
+    },
+    {
+      "id": "tech-032",
+      "prompt": "What type of test checks a single small piece of code in isolation?",
+      "options": [
+        "Unit test",
+        "Integration test",
+        "End-to-end test",
+        "Smoke test"
+      ],
+      "answer": 0,
+      "explanation": "They are fast and focused."
+    },
+    {
+      "id": "tech-033",
+      "prompt": "In test-driven development, what do you write first?",
+      "options": [
+        "A failing test",
+        "The full feature",
+        "The documentation",
+        "The deployment script"
+      ],
+      "answer": 0,
+      "explanation": "Then make it pass, then refactor."
+    },
+    {
+      "id": "tech-034",
+      "prompt": "What is improving code structure without changing behaviour?",
+      "options": [
+        "Refactoring",
+        "Debugging",
+        "Compiling",
+        "Deploying"
+      ],
+      "answer": 0,
+      "explanation": "Tests help keep it safe."
+    },
+    {
+      "id": "tech-035",
+      "prompt": "In REST APIs, which HTTP method is normally used to retrieve data?",
+      "options": [
+        "GET",
+        "POST",
+        "DELETE",
+        "PATCH"
+      ],
+      "answer": 0,
+      "explanation": "It should not change data."
+    },
+    {
+      "id": "tech-036",
+      "prompt": "What does HTTP status code 404 mean?",
+      "options": [
+        "Not found",
+        "Server error",
+        "Unauthorised",
+        "Success"
+      ],
+      "answer": 0,
+      "explanation": "200 means success."
+    },
+    {
+      "id": "tech-037",
+      "prompt": "What does HTTP status code 500 indicate?",
+      "options": [
+        "Internal server error",
+        "Not found",
+        "Redirect",
+        "Service moved"
+      ],
+      "answer": 0,
+      "explanation": "The server failed to handle a valid request."
+    },
+    {
+      "id": "tech-038",
+      "prompt": "What does the S in SOLID stand for?",
+      "options": [
+        "Single responsibility",
+        "Static typing",
+        "Simple design",
+        "Secure by default"
+      ],
+      "answer": 0,
+      "explanation": "A class should have one reason to change."
+    },
+    {
+      "id": "tech-039",
+      "prompt": "What does DRY mean in programming?",
+      "options": [
+        "Don't Repeat Yourself",
+        "Do Run Yearly",
+        "Debug Right Yourself",
+        "Data Read Yield"
+      ],
+      "answer": 0,
+      "explanation": "It discourages duplication."
+    },
+    {
+      "id": "tech-040",
+      "prompt": "What is CI in software delivery?",
+      "options": [
+        "Continuous integration",
+        "Code inspection",
+        "Cloud infrastructure",
+        "Central indexing"
+      ],
+      "answer": 0,
+      "explanation": "Changes are merged and tested often."
+    },
+    {
+      "id": "tech-041",
+      "prompt": "Which methodology works in short iterations called sprints?",
+      "options": [
+        "Scrum",
+        "Waterfall",
+        "Big bang",
+        "Rapid prototyping"
+      ],
+      "answer": 0,
+      "explanation": "Scrum is an agile framework."
+    },
+    {
+      "id": "tech-042",
+      "prompt": "Which model completes each phase before starting the next?",
+      "options": [
+        "Waterfall",
+        "Kanban",
+        "Scrum",
+        "Extreme programming"
+      ],
+      "answer": 0,
+      "explanation": "It suits stable requirements."
+    },
+    {
+      "id": "tech-043",
+      "prompt": "What attack inserts malicious database commands through input fields?",
+      "options": [
+        "SQL injection",
+        "Phishing",
+        "Denial of service",
+        "Man in the middle"
+      ],
+      "answer": 0,
+      "explanation": "Parameterised queries prevent it."
+    },
+    {
+      "id": "tech-044",
+      "prompt": "Passwords should be stored how?",
+      "options": [
+        "Salted and hashed",
+        "Plain text",
+        "Encrypted with a shared key in code",
+        "Base64 encoded"
+      ],
+      "answer": 0,
+      "explanation": "Base64 is not security."
+    },
+    {
+      "id": "tech-045",
+      "prompt": "Which format uses key-value pairs and arrays and is common in web APIs?",
+      "options": [
+        "JSON",
+        "CSV",
+        "BMP",
+        "PDF"
+      ],
+      "answer": 0,
+      "explanation": "JavaScript Object Notation."
+    },
+    {
+      "id": "tech-046",
+      "prompt": "What is a bug where memory is not released called?",
+      "options": [
+        "Memory leak",
+        "Race condition",
+        "Off-by-one",
+        "Deadlock"
+      ],
+      "answer": 0,
+      "explanation": "Usage grows over time."
+    },
+    {
+      "id": "tech-047",
+      "prompt": "Which language runs natively in web browsers?",
+      "options": [
+        "JavaScript",
+        "Python",
+        "Java",
+        "C#"
+      ],
+      "answer": 0,
+      "explanation": "WebAssembly also runs there."
+    },
+    {
+      "id": "tech-048",
+      "prompt": "What does TypeScript add to JavaScript?",
+      "options": [
+        "Static types",
+        "A new runtime",
+        "Manual memory management",
+        "A database"
+      ],
+      "answer": 0,
+      "explanation": "It compiles to JavaScript."
+    },
+    {
+      "id": "tech-049",
+      "prompt": "Open source software can be used commercially.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Licences set the conditions."
+    },
+    {
+      "id": "tech-050",
+      "prompt": "HTTPS encrypts traffic between browser and server.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "It uses TLS."
+    },
+    {
+      "id": "tech-051",
+      "prompt": "A race condition depends on the timing of concurrent operations.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Results can differ between runs."
+    },
+    {
+      "id": "tech-052",
+      "prompt": "Java and JavaScript are the same language.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "They are unrelated despite the names."
+    },
+    {
+      "id": "tech-053",
+      "prompt": "Who is credited with patenting the first practical telephone in 1876?",
+      "options": [
+        "Alexander Graham Bell",
+        "Thomas Edison",
+        "Antonio Meucci",
+        "Nikola Tesla"
+      ],
+      "answer": 0,
+      "explanation": "Others had worked on similar devices."
+    },
+    {
+      "id": "tech-054",
+      "prompt": "Who is credited with the movable-type printing press in Europe?",
+      "options": [
+        "Johannes Gutenberg",
+        "William Caxton",
+        "Leonardo da Vinci",
+        "Benjamin Franklin"
+      ],
+      "answer": 0,
+      "explanation": "Around 1440."
+    },
+    {
+      "id": "tech-055",
+      "prompt": "Which brothers made the first controlled powered flight in 1903?",
+      "options": [
+        "Wright",
+        "Montgolfier",
+        "Lumière",
+        "Grimm"
+      ],
+      "answer": 0,
+      "explanation": "At Kitty Hawk."
+    },
+    {
+      "id": "tech-056",
+      "prompt": "Who discovered penicillin in 1928?",
+      "options": [
+        "Alexander Fleming",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Edward Jenner"
+      ],
+      "answer": 0,
+      "explanation": "It became the first widely used antibiotic."
+    },
+    {
+      "id": "tech-057",
+      "prompt": "Who developed an early smallpox vaccine in 1796?",
+      "options": [
+        "Edward Jenner",
+        "Jonas Salk",
+        "Louis Pasteur",
+        "Robert Koch"
+      ],
+      "answer": 0,
+      "explanation": "He used cowpox."
+    },
+    {
+      "id": "tech-058",
+      "prompt": "Who invented dynamite?",
+      "options": [
+        "Alfred Nobel",
+        "Robert Oppenheimer",
+        "Michael Faraday",
+        "James Watt"
+      ],
+      "answer": 0,
+      "explanation": "His fortune funds the Nobel Prizes."
+    },
+    {
+      "id": "tech-059",
+      "prompt": "Whose improvements to the steam engine drove the Industrial Revolution?",
+      "options": [
+        "James Watt",
+        "George Stephenson",
+        "Isambard Brunel",
+        "Richard Arkwright"
+      ],
+      "answer": 0,
+      "explanation": "The watt is named after him."
+    },
+    {
+      "id": "tech-060",
+      "prompt": "Who demonstrated an early working television in the 1920s?",
+      "options": [
+        "John Logie Baird",
+        "Guglielmo Marconi",
+        "Charles Babbage",
+        "Samuel Morse"
+      ],
+      "answer": 0,
+      "explanation": "He was Scottish."
+    },
+    {
+      "id": "tech-061",
+      "prompt": "Who is known for pioneering long-distance radio?",
+      "options": [
+        "Guglielmo Marconi",
+        "Heinrich Hertz",
+        "Samuel Morse",
+        "Alexander Bell"
+      ],
+      "answer": 0,
+      "explanation": "Hertz had shown radio waves exist."
+    },
+    {
+      "id": "tech-062",
+      "prompt": "Which ancient people are credited with inventing paper?",
+      "options": [
+        "Chinese",
+        "Egyptians",
+        "Greeks",
+        "Romans"
+      ],
+      "answer": 0,
+      "explanation": "Cai Lun is linked with it around AD 105."
+    },
+    {
+      "id": "tech-063",
+      "prompt": "What did Percy Spencer's radar work lead him to invent?",
+      "options": [
+        "Microwave oven",
+        "Transistor",
+        "Laser",
+        "Jet engine"
+      ],
+      "answer": 0,
+      "explanation": "A chocolate bar melted in his pocket."
+    },
+    {
+      "id": "tech-064",
+      "prompt": "Which 1947 invention at Bell Labs replaced many vacuum tubes?",
+      "options": [
+        "Transistor",
+        "Integrated circuit",
+        "Microprocessor",
+        "Diode valve"
+      ],
+      "answer": 0,
+      "explanation": "It underpins modern electronics."
+    },
+    {
+      "id": "tech-065",
+      "prompt": "Who wrote the first web browser, called WorldWideWeb?",
+      "options": [
+        "Tim Berners-Lee",
+        "Marc Andreessen",
+        "Steve Jobs",
+        "Vint Cerf"
+      ],
+      "answer": 0,
+      "explanation": "He built it at CERN around 1990."
+    },
+    {
+      "id": "tech-066",
+      "prompt": "Which invention is Eli Whitney known for?",
+      "options": [
+        "Cotton gin",
+        "Sewing machine",
+        "Telegraph",
+        "Steamboat"
+      ],
+      "answer": 0,
+      "explanation": "It separated cotton fibres from seeds."
+    },
+    {
+      "id": "tech-067",
+      "prompt": "Samuel Morse is associated with which invention?",
+      "options": [
+        "Electric telegraph",
+        "Phonograph",
+        "Camera",
+        "Bicycle"
+      ],
+      "answer": 0,
+      "explanation": "Morse code is named after him."
+    },
+    {
+      "id": "tech-068",
+      "prompt": "Which device did Thomas Edison invent to record sound?",
+      "options": [
+        "Phonograph",
+        "Radio",
+        "Telephone",
+        "Gramophone disc"
+      ],
+      "answer": 0,
+      "explanation": "1877."
+    },
+    {
+      "id": "tech-069",
+      "prompt": "Thomas Edison invented the first ever electric light.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Others made electric lamps before him; he made a practical one."
+    },
+    {
+      "id": "tech-070",
+      "prompt": "The compass was first developed in China.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "It was later used for navigation."
+    },
+    {
+      "id": "tech-071",
+      "prompt": "What does API stand for?",
+      "options": [
+        "Application Programming Interface",
+        "Automated Program Integration",
+        "Applied Process Instruction",
+        "Application Protocol Internet"
+      ],
+      "answer": 0,
+      "explanation": "It defines how software components talk."
+    },
+    {
+      "id": "tech-072",
+      "prompt": "Which structure has a root and child nodes?",
+      "options": [
+        "Tree",
+        "Queue",
+        "Stack",
+        "Array"
+      ],
+      "answer": 0,
+      "explanation": "A binary tree has at most two children per node."
+    },
+    {
+      "id": "tech-073",
+      "prompt": "What does a primary key do in a database table?",
+      "options": [
+        "Uniquely identifies each row",
+        "Encrypts the table",
+        "Sorts the columns",
+        "Links to the internet"
+      ],
+      "answer": 0,
+      "explanation": "A foreign key points to one."
+    },
+    {
+      "id": "tech-074",
+      "prompt": "What is packaging an app with its dependencies to run consistently called?",
+      "options": [
+        "Containerisation",
+        "Compilation",
+        "Serialisation",
+        "Virtual memory"
+      ],
+      "answer": 0,
+      "explanation": "Docker is a common tool."
+    },
+    {
+      "id": "tech-075",
+      "prompt": "In object-oriented programming, what lets a class take on another's members?",
+      "options": [
+        "Inheritance",
+        "Encapsulation",
+        "Abstraction",
+        "Overloading"
+      ],
+      "answer": 0,
+      "explanation": "The new class is a subclass."
+    }
+  ]
+}

@@ -16,3 +16,16 @@ test('every image a question names exists in content/images', () => {
     .filter((q) => q.image && !images.includes(`../../content/images/${q.image}`))
   expect(missing.map((q) => q.id)).toEqual([])
 })
+
+test('no question is asked twice', () => {
+  const keys = files.flatMap((f) => parseQuestionFile(f).questions).map((q) => `${q.prompt}|${q.image ?? ''}`)
+  expect(keys.filter((k, i) => keys.indexOf(k) !== i)).toEqual([])
+})
+
+test('true or false questions list True first', () => {
+  const odd = files
+    .flatMap((f) => parseQuestionFile(f).questions)
+    .filter((q) => q.options.includes('True') || q.options.includes('False'))
+    .filter((q) => q.options.join() !== 'True,False')
+  expect(odd).toEqual([])
+})

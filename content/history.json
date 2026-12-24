@@ -120,6 +120,1030 @@
       ],
       "answer": 1,
       "explanation": "William of Normandy defeated Harold II."
+    },
+    {
+      "id": "hist-011",
+      "prompt": "In which year did the Western Roman Empire fall, by the usual dating?",
+      "options": [
+        "476",
+        "410",
+        "395",
+        "527"
+      ],
+      "answer": 0,
+      "explanation": "The last western emperor, Romulus Augustulus, was deposed."
+    },
+    {
+      "id": "hist-012",
+      "prompt": "In which year did Constantinople fall to the Ottomans?",
+      "options": [
+        "1453",
+        "1204",
+        "1389",
+        "1492"
+      ],
+      "answer": 0,
+      "explanation": "Sultan Mehmed II took the city, ending the Byzantine Empire."
+    },
+    {
+      "id": "hist-013",
+      "prompt": "In which year did Columbus first reach the Americas?",
+      "options": [
+        "1492",
+        "1488",
+        "1498",
+        "1507"
+      ],
+      "answer": 0,
+      "explanation": "He landed in the Bahamas in October."
+    },
+    {
+      "id": "hist-014",
+      "prompt": "Which treaty formally ended the First World War with Germany?",
+      "options": [
+        "Treaty of Versailles",
+        "Treaty of Utrecht",
+        "Treaty of Trianon",
+        "Treaty of Paris"
+      ],
+      "answer": 0,
+      "explanation": "It was signed in June 1919."
+    },
+    {
+      "id": "hist-015",
+      "prompt": "The assassination of which archduke helped trigger the First World War?",
+      "options": [
+        "Franz Ferdinand",
+        "Maximilian",
+        "Rudolf",
+        "Karl Ludwig"
+      ],
+      "answer": 0,
+      "explanation": "He was shot in Sarajevo in June 1914."
+    },
+    {
+      "id": "hist-016",
+      "prompt": "In which year did the Russian October Revolution take place?",
+      "options": [
+        "1917",
+        "1905",
+        "1914",
+        "1922"
+      ],
+      "answer": 0,
+      "explanation": "The Bolsheviks seized power."
+    },
+    {
+      "id": "hist-017",
+      "prompt": "Which empire was ruled by Genghis Khan?",
+      "options": [
+        "Mongol",
+        "Ottoman",
+        "Mughal",
+        "Persian"
+      ],
+      "answer": 0,
+      "explanation": "He united the Mongol tribes in 1206."
+    },
+    {
+      "id": "hist-018",
+      "prompt": "The Black Death reached Europe in which century?",
+      "options": [
+        "14th",
+        "11th",
+        "12th",
+        "16th"
+      ],
+      "answer": 0,
+      "explanation": "It arrived in 1347."
+    },
+    {
+      "id": "hist-019",
+      "prompt": "Which English king had six wives?",
+      "options": [
+        "Henry VIII",
+        "Henry VII",
+        "Edward VI",
+        "Charles II"
+      ],
+      "answer": 0,
+      "explanation": "His break with Rome led to the Church of England."
+    },
+    {
+      "id": "hist-020",
+      "prompt": "In which year did the Great Fire of London occur?",
+      "options": [
+        "1666",
+        "1605",
+        "1649",
+        "1707"
+      ],
+      "answer": 0,
+      "explanation": "It began in a bakery on Pudding Lane."
+    },
+    {
+      "id": "hist-021",
+      "prompt": "Which document of 1776 announced the American colonies' break from Britain?",
+      "options": [
+        "Declaration of Independence",
+        "Constitution",
+        "Bill of Rights",
+        "Articles of Confederation"
+      ],
+      "answer": 0,
+      "explanation": "Congress adopted it on 4 July."
+    },
+    {
+      "id": "hist-022",
+      "prompt": "At which battle was Napoleon finally defeated in 1815?",
+      "options": [
+        "Waterloo",
+        "Austerlitz",
+        "Trafalgar",
+        "Leipzig"
+      ],
+      "answer": 0,
+      "explanation": "Wellington and Blücher defeated him."
+    },
+    {
+      "id": "hist-023",
+      "prompt": "In which year did India become independent from Britain?",
+      "options": [
+        "1947",
+        "1942",
+        "1950",
+        "1957"
+      ],
+      "answer": 0,
+      "explanation": "Partition created India and Pakistan."
+    },
+    {
+      "id": "hist-024",
+      "prompt": "Which country gave the Statue of Liberty to the United States?",
+      "options": [
+        "France",
+        "Britain",
+        "Spain",
+        "Italy"
+      ],
+      "answer": 0,
+      "explanation": "It was dedicated in 1886."
+    },
+    {
+      "id": "hist-025",
+      "prompt": "The Cuban Missile Crisis took place in which year?",
+      "options": [
+        "1962",
+        "1956",
+        "1959",
+        "1968"
+      ],
+      "answer": 0,
+      "explanation": "The US and Soviet Union came close to nuclear war."
+    },
+    {
+      "id": "hist-026",
+      "prompt": "In which year was the United Nations founded?",
+      "options": [
+        "1945",
+        "1919",
+        "1948",
+        "1951"
+      ],
+      "answer": 0,
+      "explanation": "It replaced the League of Nations."
+    },
+    {
+      "id": "hist-027",
+      "prompt": "Who became South Africa's president after the 1994 election?",
+      "options": [
+        "Nelson Mandela",
+        "F. W. de Klerk",
+        "Thabo Mbeki",
+        "Desmond Tutu"
+      ],
+      "answer": 0,
+      "explanation": "It was the first election open to all races."
+    },
+    {
+      "id": "hist-028",
+      "prompt": "Which dynasty built most of the Great Wall that survives today?",
+      "options": [
+        "Ming",
+        "Qin",
+        "Han",
+        "Tang"
+      ],
+      "answer": 0,
+      "explanation": "Earlier walls were largely rebuilt or have eroded."
+    },
+    {
+      "id": "hist-029",
+      "prompt": "The Renaissance is generally said to have begun in which country?",
+      "options": [
+        "Italy",
+        "France",
+        "England",
+        "Germany"
+      ],
+      "answer": 0,
+      "explanation": "Florence was an early centre."
+    },
+    {
+      "id": "hist-030",
+      "prompt": "The Spanish Armada attempted to invade England in which year?",
+      "options": [
+        "1588",
+        "1558",
+        "1605",
+        "1642"
+      ],
+      "answer": 0,
+      "explanation": "English fire ships and storms defeated it."
+    },
+    {
+      "id": "hist-031",
+      "prompt": "Which city was destroyed by Vesuvius in AD 79 along with Herculaneum?",
+      "options": [
+        "Pompeii",
+        "Ostia",
+        "Syracuse",
+        "Carthage"
+      ],
+      "answer": 0,
+      "explanation": "Ash preserved it for centuries."
+    },
+    {
+      "id": "hist-032",
+      "prompt": "The Industrial Revolution began in which country?",
+      "options": [
+        "Great Britain",
+        "United States",
+        "Germany",
+        "France"
+      ],
+      "answer": 0,
+      "explanation": "It started in the second half of the 18th century."
+    },
+    {
+      "id": "hist-033",
+      "prompt": "Which war was fought between the houses of Lancaster and York?",
+      "options": [
+        "Wars of the Roses",
+        "Hundred Years' War",
+        "English Civil War",
+        "War of Jenkins' Ear"
+      ],
+      "answer": 0,
+      "explanation": "Henry Tudor's victory ended it."
+    },
+    {
+      "id": "hist-034",
+      "prompt": "In which year did the Soviet Union dissolve?",
+      "options": [
+        "1991",
+        "1989",
+        "1990",
+        "1993"
+      ],
+      "answer": 0,
+      "explanation": "Its republics became independent states."
+    },
+    {
+      "id": "hist-035",
+      "prompt": "The 1066 Norman conquest was led by whom?",
+      "options": [
+        "William of Normandy",
+        "Harold Godwinson",
+        "Harald Hardrada",
+        "Edward the Confessor"
+      ],
+      "answer": 0,
+      "explanation": "He was crowned on Christmas Day."
+    },
+    {
+      "id": "hist-036",
+      "prompt": "Which ancient library was famously located in Egypt?",
+      "options": [
+        "Library of Alexandria",
+        "Library of Pergamum",
+        "Library of Nineveh",
+        "Library of Celsus"
+      ],
+      "answer": 0,
+      "explanation": "It was the great centre of ancient scholarship."
+    },
+    {
+      "id": "hist-037",
+      "prompt": "The Hundred Years' War lasted exactly 100 years.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "It ran from 1337 to 1453, which is 116 years."
+    },
+    {
+      "id": "hist-038",
+      "prompt": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "The pyramid dates from about 2560 BC and Cleopatra died in 30 BC."
+    },
+    {
+      "id": "hist-039",
+      "prompt": "Oxford University is older than the Aztec capital Tenochtitlan.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Teaching at Oxford dates from before 1100; Tenochtitlan was founded around 1325."
+    },
+    {
+      "id": "hist-040",
+      "prompt": "Napoleon was born in Corsica.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "He was born in Ajaccio in 1769."
+    },
+    {
+      "id": "hist-041",
+      "prompt": "The United States entered the Second World War in 1939.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "It entered in December 1941, after Pearl Harbor."
+    },
+    {
+      "id": "hist-042",
+      "prompt": "Women in Switzerland gained the federal vote in 1971.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "It was late compared with most of Europe."
+    },
+    {
+      "id": "hist-043",
+      "prompt": "The Titanic sank in the Pacific Ocean.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "It sank in the North Atlantic."
+    },
+    {
+      "id": "hist-044",
+      "prompt": "Who developed the theory of general relativity?",
+      "options": [
+        "Albert Einstein",
+        "Isaac Newton",
+        "Niels Bohr",
+        "Max Planck"
+      ],
+      "answer": 0,
+      "explanation": "He published it in 1915."
+    },
+    {
+      "id": "hist-045",
+      "prompt": "Who wrote the plays Hamlet and Macbeth?",
+      "options": [
+        "William Shakespeare",
+        "Christopher Marlowe",
+        "Ben Jonson",
+        "John Milton"
+      ],
+      "answer": 0,
+      "explanation": "Both are tragedies."
+    },
+    {
+      "id": "hist-046",
+      "prompt": "Who painted the Mona Lisa?",
+      "options": [
+        "Leonardo da Vinci",
+        "Michelangelo",
+        "Raphael",
+        "Titian"
+      ],
+      "answer": 0,
+      "explanation": "It hangs in the Louvre."
+    },
+    {
+      "id": "hist-047",
+      "prompt": "Who painted the ceiling of the Sistine Chapel?",
+      "options": [
+        "Michelangelo",
+        "Leonardo da Vinci",
+        "Raphael",
+        "Caravaggio"
+      ],
+      "answer": 0,
+      "explanation": "He worked on it from 1508 to 1512."
+    },
+    {
+      "id": "hist-048",
+      "prompt": "Who was the first person to win Nobel Prizes in two different sciences?",
+      "options": [
+        "Marie Curie",
+        "Linus Pauling",
+        "John Bardeen",
+        "Frederick Sanger"
+      ],
+      "answer": 0,
+      "explanation": "She won in physics in 1903 and chemistry in 1911."
+    },
+    {
+      "id": "hist-049",
+      "prompt": "Who wrote On the Origin of Species?",
+      "options": [
+        "Charles Darwin",
+        "Alfred Russel Wallace",
+        "Gregor Mendel",
+        "Thomas Huxley"
+      ],
+      "answer": 0,
+      "explanation": "It was published in 1859."
+    },
+    {
+      "id": "hist-050",
+      "prompt": "Who was the first person in space?",
+      "options": [
+        "Yuri Gagarin",
+        "Alan Shepard",
+        "John Glenn",
+        "Neil Armstrong"
+      ],
+      "answer": 0,
+      "explanation": "He orbited Earth in April 1961."
+    },
+    {
+      "id": "hist-051",
+      "prompt": "Who composed the Ninth Symphony that ends with Ode to Joy?",
+      "options": [
+        "Beethoven",
+        "Mozart",
+        "Haydn",
+        "Brahms"
+      ],
+      "answer": 0,
+      "explanation": "He was almost completely deaf by then."
+    },
+    {
+      "id": "hist-052",
+      "prompt": "Who led the Salt March of 1930?",
+      "options": [
+        "Mahatma Gandhi",
+        "Jawaharlal Nehru",
+        "Subhas Chandra Bose",
+        "B. R. Ambedkar"
+      ],
+      "answer": 0,
+      "explanation": "It protested the British salt tax."
+    },
+    {
+      "id": "hist-053",
+      "prompt": "Who delivered the \"I Have a Dream\" speech?",
+      "options": [
+        "Martin Luther King Jr.",
+        "Malcolm X",
+        "John F. Kennedy",
+        "Frederick Douglass"
+      ],
+      "answer": 0,
+      "explanation": "He gave it in Washington in 1963."
+    },
+    {
+      "id": "hist-054",
+      "prompt": "Who is known for pioneering work in modern nursing during the Crimean War?",
+      "options": [
+        "Florence Nightingale",
+        "Edith Cavell",
+        "Clara Barton",
+        "Elizabeth Fry"
+      ],
+      "answer": 0,
+      "explanation": "She also used statistics to argue for reform."
+    },
+    {
+      "id": "hist-055",
+      "prompt": "Which explorer led the first voyage to circumnavigate the globe, though he died on the way?",
+      "options": [
+        "Ferdinand Magellan",
+        "Francis Drake",
+        "Vasco da Gama",
+        "James Cook"
+      ],
+      "answer": 0,
+      "explanation": "Juan Sebastián Elcano completed it."
+    },
+    {
+      "id": "hist-056",
+      "prompt": "Who wrote Pride and Prejudice?",
+      "options": [
+        "Jane Austen",
+        "Charlotte Brontë",
+        "George Eliot",
+        "Mary Shelley"
+      ],
+      "answer": 0,
+      "explanation": "It appeared in 1813."
+    },
+    {
+      "id": "hist-057",
+      "prompt": "Who wrote Frankenstein?",
+      "options": [
+        "Mary Shelley",
+        "Bram Stoker",
+        "Emily Brontë",
+        "Jane Austen"
+      ],
+      "answer": 0,
+      "explanation": "It was published in 1818."
+    },
+    {
+      "id": "hist-058",
+      "prompt": "Who was the British Prime Minister for most of the Second World War?",
+      "options": [
+        "Winston Churchill",
+        "Neville Chamberlain",
+        "Clement Attlee",
+        "Anthony Eden"
+      ],
+      "answer": 0,
+      "explanation": "He took office in May 1940."
+    },
+    {
+      "id": "hist-059",
+      "prompt": "Which queen reigned over the United Kingdom from 1837 to 1901?",
+      "options": [
+        "Victoria",
+        "Anne",
+        "Elizabeth I",
+        "Mary II"
+      ],
+      "answer": 0,
+      "explanation": "Her reign lasted over 63 years."
+    },
+    {
+      "id": "hist-060",
+      "prompt": "Who was the first emperor of Rome?",
+      "options": [
+        "Augustus",
+        "Julius Caesar",
+        "Nero",
+        "Tiberius"
+      ],
+      "answer": 0,
+      "explanation": "He was born Gaius Octavius."
+    },
+    {
+      "id": "hist-061",
+      "prompt": "Which Macedonian ruler built an empire stretching to India by age 30?",
+      "options": [
+        "Alexander the Great",
+        "Philip II",
+        "Darius I",
+        "Cyrus the Great"
+      ],
+      "answer": 0,
+      "explanation": "He died in Babylon in 323 BC."
+    },
+    {
+      "id": "hist-062",
+      "prompt": "Who refused to give up a bus seat in Montgomery in 1955?",
+      "options": [
+        "Rosa Parks",
+        "Harriet Tubman",
+        "Coretta Scott King",
+        "Angela Davis"
+      ],
+      "answer": 0,
+      "explanation": "Her arrest led to a bus boycott."
+    },
+    {
+      "id": "hist-063",
+      "prompt": "Julius Caesar was a Roman emperor.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "He was a dictator of the Republic; Augustus was the first emperor."
+    },
+    {
+      "id": "hist-064",
+      "prompt": "Marie Curie was born in Poland.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "She was born in Warsaw."
+    },
+    {
+      "id": "hist-065",
+      "prompt": "Vincent van Gogh was a Dutch painter.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "He did much of his best-known work in France."
+    },
+    {
+      "id": "hist-066",
+      "prompt": "Mozart composed The Four Seasons.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Vivaldi composed it."
+    },
+    {
+      "id": "hist-067",
+      "prompt": "Galileo invented the printing press.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Johannes Gutenberg developed movable-type printing in Europe."
+    },
+    {
+      "id": "hist-068",
+      "prompt": "In Greek mythology, who is king of the gods?",
+      "options": [
+        "Zeus",
+        "Poseidon",
+        "Hades",
+        "Apollo"
+      ],
+      "answer": 0,
+      "explanation": "He ruled from Mount Olympus."
+    },
+    {
+      "id": "hist-069",
+      "prompt": "Who is the Greek goddess of wisdom?",
+      "options": [
+        "Athena",
+        "Aphrodite",
+        "Artemis",
+        "Hera"
+      ],
+      "answer": 0,
+      "explanation": "She is said to have sprung from Zeus's head."
+    },
+    {
+      "id": "hist-070",
+      "prompt": "What is the Roman name for the god of the sea?",
+      "options": [
+        "Neptune",
+        "Mars",
+        "Mercury",
+        "Vulcan"
+      ],
+      "answer": 0,
+      "explanation": "His Greek equivalent is Poseidon."
+    },
+    {
+      "id": "hist-071",
+      "prompt": "Which hero was nearly invulnerable except for his heel?",
+      "options": [
+        "Achilles",
+        "Hector",
+        "Perseus",
+        "Odysseus"
+      ],
+      "answer": 0,
+      "explanation": "Hence \"Achilles' heel\"."
+    },
+    {
+      "id": "hist-072",
+      "prompt": "Who opened a jar that released evils into the world?",
+      "options": [
+        "Pandora",
+        "Persephone",
+        "Medea",
+        "Cassandra"
+      ],
+      "answer": 0,
+      "explanation": "Only hope remained inside."
+    },
+    {
+      "id": "hist-073",
+      "prompt": "Which creature did Theseus kill in the labyrinth?",
+      "options": [
+        "Minotaur",
+        "Hydra",
+        "Chimera",
+        "Cyclops"
+      ],
+      "answer": 0,
+      "explanation": "It was half man and half bull."
+    },
+    {
+      "id": "hist-074",
+      "prompt": "In Norse mythology, what is the name of Thor's hammer?",
+      "options": [
+        "Mjölnir",
+        "Gungnir",
+        "Excalibur",
+        "Gram"
+      ],
+      "answer": 0,
+      "explanation": "Gungnir is Odin's spear."
+    },
+    {
+      "id": "hist-075",
+      "prompt": "Who is the chief god in Norse mythology?",
+      "options": [
+        "Odin",
+        "Thor",
+        "Loki",
+        "Freyr"
+      ],
+      "answer": 0,
+      "explanation": "He gave an eye for wisdom."
+    },
+    {
+      "id": "hist-076",
+      "prompt": "In Egyptian mythology, which god has the head of a jackal?",
+      "options": [
+        "Anubis",
+        "Horus",
+        "Thoth",
+        "Sobek"
+      ],
+      "answer": 0,
+      "explanation": "He is linked with embalming."
+    },
+    {
+      "id": "hist-077",
+      "prompt": "Which Egyptian god was associated with the Sun?",
+      "options": [
+        "Ra",
+        "Osiris",
+        "Set",
+        "Geb"
+      ],
+      "answer": 0,
+      "explanation": "He was often shown with a falcon head."
+    },
+    {
+      "id": "hist-078",
+      "prompt": "Who flew too close to the Sun on wings of wax?",
+      "options": [
+        "Icarus",
+        "Daedalus",
+        "Phaethon",
+        "Bellerophon"
+      ],
+      "answer": 0,
+      "explanation": "His father Daedalus made the wings."
+    },
+    {
+      "id": "hist-079",
+      "prompt": "In Hindu tradition, which deity has the head of an elephant?",
+      "options": [
+        "Ganesha",
+        "Hanuman",
+        "Shiva",
+        "Vishnu"
+      ],
+      "answer": 0,
+      "explanation": "He is known as the remover of obstacles."
+    },
+    {
+      "id": "hist-080",
+      "prompt": "What is the Norse end-of-the-world event called?",
+      "options": [
+        "Ragnarök",
+        "Valhalla",
+        "Yggdrasil",
+        "Bifröst"
+      ],
+      "answer": 0,
+      "explanation": "Valhalla is Odin's hall."
+    },
+    {
+      "id": "hist-081",
+      "prompt": "Which monster turned people to stone with her gaze?",
+      "options": [
+        "Medusa",
+        "Scylla",
+        "Harpy",
+        "Siren"
+      ],
+      "answer": 0,
+      "explanation": "Perseus beheaded her."
+    },
+    {
+      "id": "hist-082",
+      "prompt": "Hades was the Greek god of war.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Ares was the god of war; Hades ruled the underworld."
+    },
+    {
+      "id": "hist-083",
+      "prompt": "Romulus and Remus were said to have been raised by a she-wolf.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Romulus is the legendary founder of Rome."
+    },
+    {
+      "id": "hist-084",
+      "prompt": "Anthropology is the study of what?",
+      "options": [
+        "Humans and their societies",
+        "Insects",
+        "Ancient rocks",
+        "Weather patterns"
+      ],
+      "answer": 0,
+      "explanation": "It includes culture, language, biology and archaeology."
+    },
+    {
+      "id": "hist-085",
+      "prompt": "On which continent did Homo sapiens originate?",
+      "options": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "Australia"
+      ],
+      "answer": 0,
+      "explanation": "Early fossils come from sites such as Jebel Irhoud and Omo."
+    },
+    {
+      "id": "hist-086",
+      "prompt": "What is the name of the famous 3.2-million-year-old hominin skeleton found in Ethiopia in 1974?",
+      "options": [
+        "Lucy",
+        "Ötzi",
+        "Ardi",
+        "Turkana Boy"
+      ],
+      "answer": 0,
+      "explanation": "She belongs to Australopithecus afarensis."
+    },
+    {
+      "id": "hist-087",
+      "prompt": "The shift from hunting and gathering to farming is called what?",
+      "options": [
+        "Neolithic Revolution",
+        "Bronze Age Collapse",
+        "Enlightenment",
+        "Great Migration"
+      ],
+      "answer": 0,
+      "explanation": "It began about 10,000 or more years ago."
+    },
+    {
+      "id": "hist-088",
+      "prompt": "Which writing system, developed in Mesopotamia, used wedge-shaped marks?",
+      "options": [
+        "Cuneiform",
+        "Hieroglyphics",
+        "Linear B",
+        "Runes"
+      ],
+      "answer": 0,
+      "explanation": "It was pressed into clay."
+    },
+    {
+      "id": "hist-089",
+      "prompt": "What is the term for judging another culture by the standards of your own?",
+      "options": [
+        "Ethnocentrism",
+        "Cultural relativism",
+        "Assimilation",
+        "Syncretism"
+      ],
+      "answer": 0,
+      "explanation": "Cultural relativism is the opposing approach."
+    },
+    {
+      "id": "hist-090",
+      "prompt": "Which method involves living within a community to study it?",
+      "options": [
+        "Participant observation",
+        "Carbon dating",
+        "Double-blind trial",
+        "Census sampling"
+      ],
+      "answer": 0,
+      "explanation": "Bronisław Malinowski helped establish it."
+    },
+    {
+      "id": "hist-091",
+      "prompt": "What is a society called when descent is traced through the mother?",
+      "options": [
+        "Matrilineal",
+        "Patrilineal",
+        "Bilateral",
+        "Patriarchal"
+      ],
+      "answer": 0,
+      "explanation": "Matriarchy refers to rule, not descent."
+    },
+    {
+      "id": "hist-092",
+      "prompt": "Modern humans and Neanderthals interbred.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Many people today carry a small amount of Neanderthal DNA."
+    },
+    {
+      "id": "hist-093",
+      "prompt": "Humans evolved from chimpanzees.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Humans and chimpanzees share a common ancestor."
+    },
+    {
+      "id": "hist-094",
+      "prompt": "The Korean War, begun in 1950, stopped with an armistice in which year?",
+      "options": [
+        "1953",
+        "1951",
+        "1955",
+        "1960"
+      ],
+      "answer": 0,
+      "explanation": "No peace treaty followed."
+    },
+    {
+      "id": "hist-095",
+      "prompt": "Which city was the first to suffer an atomic bombing?",
+      "options": [
+        "Hiroshima",
+        "Nagasaki",
+        "Tokyo",
+        "Kyoto"
+      ],
+      "answer": 0,
+      "explanation": "On 6 August 1945."
+    },
+    {
+      "id": "hist-096",
+      "prompt": "The D-Day landings took place in which French region?",
+      "options": [
+        "Normandy",
+        "Brittany",
+        "Provence",
+        "Alsace"
+      ],
+      "answer": 0,
+      "explanation": "6 June 1944."
+    },
+    {
+      "id": "hist-097",
+      "prompt": "In which year was the Slavery Abolition Act passed for the British Empire?",
+      "options": [
+        "1833",
+        "1807",
+        "1865",
+        "1791"
+      ],
+      "answer": 0,
+      "explanation": "The 1807 Act had ended the trade."
+    },
+    {
+      "id": "hist-098",
+      "prompt": "Which civilisation is credited with the Code of Hammurabi?",
+      "options": [
+        "Babylonian",
+        "Egyptian",
+        "Phoenician",
+        "Hittite"
+      ],
+      "answer": 0,
+      "explanation": "It dates from about 1750 BC."
     }
   ]
 }
